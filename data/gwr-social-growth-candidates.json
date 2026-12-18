@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T20:35:27.161Z",
-  "source_generated_at": "2026-12-17T20:35:26.923Z",
+  "generated_at": "2026-12-18T00:35:05.139Z",
+  "source_generated_at": "2026-12-18T00:35:04.926Z",
   "brand": "Global Work Radar",
   "purpose": "Turn verified market changes into GWR-owned traffic, explicit buyer-reaction evidence, and revenue opportunities without fabricating publication state.",
   "channel_policy": "GWR_CHANNEL_ONLY",
@@ -32,32 +32,32 @@
     ],
     "revenue_first": true
   },
-  "candidate_count": 10,
+  "candidate_count": 12,
   "candidates": [
     {
-      "candidate_id": "gwr-alert-c89568e02f84",
+      "candidate_id": "gwr-alert-babf33285c88",
       "signal_type": "GWR_ALERT",
       "objective": "qualified_revenue_growth",
-      "score": 98,
-      "source_generated_at": "2026-12-17T20:35:26.923Z",
+      "score": 108,
+      "source_generated_at": "2026-12-18T00:35:04.926Z",
       "claim_scope": "snapshot_change_only_no_hiring_outcome_inference",
       "text": {
-        "x": "【GWR ALERT】Welo Global｜Japanese to Chinese Lyrics Evaluator/Annotator｜新着Signal。日本対象可否・公式求人・鮮度を確認して追跡しています。次の変化もGWRで更新。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-c89568e02f84&q=Welo+…",
-        "bluesky": "GWR ALERT｜Welo Global｜Japanese to Chinese Lyrics Evaluator/Annotator｜新着Signal。日本対象可否・公式求人・鮮度を確認して継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-c89568e02f84&q=Welo+Global&intent=general",
-        "linkedin": "GWR Market Alert Welo Global｜Japanese to Chinese Lyrics Evaluator/Annotator｜新着Signal。採用結果の予測ではなく、GWRの検証済み求人スナップショットで確認できた変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-c89568e02f84&q=Welo+Global&intent=general"
+        "x": "【GWR ALERT】Volga Partners｜Japanese Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator｜前回スナップショット比 +2。日本対象可否・公式求人・鮮度を確認して追跡しています。次の変化もGWRで更新。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&u…",
+        "bluesky": "GWR ALERT｜Volga Partners｜Japanese Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator｜前回スナップショット比 +2。日本対象可否・公式求人・鮮度を確認して継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-babf33285c88&q=…",
+        "linkedin": "GWR Market Alert Volga Partners｜Japanese Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator｜前回スナップショット比 +2。採用結果の予測ではなく、GWRの検証済み求人スナップショットで確認できた変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-babf33285c88&q=Volga+Partners&intent=general"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-c89568e02f84&q=Welo+Global&intent=general",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-babf33285c88&q=Volga+Partners&intent=general",
       "evidence": [
         {
-          "job_id": "lever-61d74c8cb81b04a48929bdad",
-          "employer": "Welo Global",
-          "title": "Japanese to Chinese Lyrics Evaluator/Annotator",
-          "source": "Lever / Welo Global",
-          "official_url": "https://jobs.lever.co/weloglobal/e4d35ebc-7a0e-4429-bc70-997a9b0b6318/apply",
-          "last_verified_at": "2026-12-17T20:34:24.548Z",
+          "job_id": "workable-89f4e17e2b",
+          "employer": "Volga Partners",
+          "title": "Japanese Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator",
+          "source": "Workable",
+          "official_url": "https://apply.workable.com/j/89F4E17E2B",
+          "last_verified_at": "2026-12-18T00:34:38.742Z",
           "freshness_bucket": "NEW_24H",
-          "hiring_momentum": "STEADY",
-          "hiring_delta": 0
+          "hiring_momentum": "HIRING_UP",
+          "hiring_delta": 2
         }
       ],
       "measurement_chain": [
@@ -73,29 +73,29 @@
       "rank": 1
     },
     {
-      "candidate_id": "gwr-alert-78cdf2ae2fe7",
+      "candidate_id": "gwr-alert-143bacd87ddc",
       "signal_type": "GWR_ALERT",
       "objective": "qualified_revenue_growth",
-      "score": 98,
-      "source_generated_at": "2026-12-17T20:35:26.923Z",
+      "score": 108,
+      "source_generated_at": "2026-12-18T00:35:04.926Z",
       "claim_scope": "snapshot_change_only_no_hiring_outcome_inference",
       "text": {
-        "x": "【GWR ALERT】Volga Partners｜Japanese Language, Labor & Payroll HR Compliance Specialist (SME) - AI Evaluator｜新着Signal。日本対象可否・公式求人・鮮度を確認して追跡しています。次の変化もGWRで更新。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_c…",
-        "bluesky": "GWR ALERT｜Volga Partners｜Japanese Language, Labor & Payroll HR Compliance Specialist (SME) - AI Evaluator｜新着Signal。日本対象可否・公式求人・鮮度を確認して継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-78cdf2ae2fe7&q=Volg…",
-        "linkedin": "GWR Market Alert Volga Partners｜Japanese Language, Labor & Payroll HR Compliance Specialist (SME) - AI Evaluator｜新着Signal。採用結果の予測ではなく、GWRの検証済み求人スナップショットで確認できた変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-78cdf2ae2fe7&q=Volga+Partners&intent=general"
+        "x": "【GWR ALERT】Volga Partners｜Vietnamese Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator｜前回スナップショット比 +2。日本対象可否・公式求人・鮮度を確認して追跡しています。次の変化もGWRで更新。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth…",
+        "bluesky": "GWR ALERT｜Volga Partners｜Vietnamese Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator｜前回スナップショット比 +2。日本対象可否・公式求人・鮮度を確認して継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-143bacd87ddc&…",
+        "linkedin": "GWR Market Alert Volga Partners｜Vietnamese Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator｜前回スナップショット比 +2。採用結果の予測ではなく、GWRの検証済み求人スナップショットで確認できた変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-143bacd87ddc&q=Volga+Partners&intent=general"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-78cdf2ae2fe7&q=Volga+Partners&intent=general",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-143bacd87ddc&q=Volga+Partners&intent=general",
       "evidence": [
         {
-          "job_id": "workable-0ea4e74a88",
+          "job_id": "workable-e7538519cf",
           "employer": "Volga Partners",
-          "title": "Japanese Language, Labor & Payroll HR Compliance Specialist (SME) - AI Evaluator",
+          "title": "Vietnamese Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator",
           "source": "Workable",
-          "official_url": "https://apply.workable.com/j/0EA4E74A88",
-          "last_verified_at": "2026-12-17T20:35:03.424Z",
+          "official_url": "https://apply.workable.com/j/E7538519CF",
+          "last_verified_at": "2026-12-18T00:34:38.742Z",
           "freshness_bucket": "NEW_24H",
-          "hiring_momentum": "STEADY",
-          "hiring_delta": 0
+          "hiring_momentum": "HIRING_UP",
+          "hiring_delta": 2
         }
       ],
       "measurement_chain": [
@@ -111,29 +111,29 @@
       "rank": 2
     },
     {
-      "candidate_id": "gwr-alert-06a586d2e879",
+      "candidate_id": "gwr-alert-445c959e37f4",
       "signal_type": "GWR_ALERT",
       "objective": "qualified_revenue_growth",
-      "score": 98,
-      "source_generated_at": "2026-12-17T20:35:26.923Z",
+      "score": 108,
+      "source_generated_at": "2026-12-18T00:35:04.926Z",
       "claim_scope": "snapshot_change_only_no_hiring_outcome_inference",
       "text": {
-        "x": "【GWR ALERT】Volga Partners｜Japanese Language | Legal Subject Matter Expert (SME) - AI Evaluator｜新着Signal。日本対象可否・公式求人・鮮度を確認して追跡しています。次の変化もGWRで更新。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-a…",
-        "bluesky": "GWR ALERT｜Volga Partners｜Japanese Language | Legal Subject Matter Expert (SME) - AI Evaluator｜新着Signal。日本対象可否・公式求人・鮮度を確認して継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-06a586d2e879&q=Volga+Partners&i…",
-        "linkedin": "GWR Market Alert Volga Partners｜Japanese Language | Legal Subject Matter Expert (SME) - AI Evaluator｜新着Signal。採用結果の予測ではなく、GWRの検証済み求人スナップショットで確認できた変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-06a586d2e879&q=Volga+Partners&intent=general"
+        "x": "【GWR ALERT】Volga Partners｜Vietnamese | Labor & Payroll HR Compliance Specialist (SME) - AI Evaluator｜前回スナップショット比 +2。日本対象可否・公式求人・鮮度を確認して追跡しています。次の変化もGWRで更新。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_c…",
+        "bluesky": "GWR ALERT｜Volga Partners｜Vietnamese | Labor & Payroll HR Compliance Specialist (SME) - AI Evaluator｜前回スナップショット比 +2。日本対象可否・公式求人・鮮度を確認して継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-445c959e37f4&q=Volg…",
+        "linkedin": "GWR Market Alert Volga Partners｜Vietnamese | Labor & Payroll HR Compliance Specialist (SME) - AI Evaluator｜前回スナップショット比 +2。採用結果の予測ではなく、GWRの検証済み求人スナップショットで確認できた変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-445c959e37f4&q=Volga+Partners&intent=general"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-06a586d2e879&q=Volga+Partners&intent=general",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-445c959e37f4&q=Volga+Partners&intent=general",
       "evidence": [
         {
-          "job_id": "workable-f2978f453a",
+          "job_id": "workable-1a5ec1b8e6",
           "employer": "Volga Partners",
-          "title": "Japanese Language | Legal Subject Matter Expert (SME) - AI Evaluator",
+          "title": "Vietnamese | Labor & Payroll HR Compliance Specialist (SME) - AI Evaluator",
           "source": "Workable",
-          "official_url": "https://apply.workable.com/j/F2978F453A",
-          "last_verified_at": "2026-12-17T20:35:03.424Z",
+          "official_url": "https://apply.workable.com/j/1A5EC1B8E6",
+          "last_verified_at": "2026-12-18T00:34:38.742Z",
           "freshness_bucket": "NEW_24H",
-          "hiring_momentum": "STEADY",
-          "hiring_delta": 0
+          "hiring_momentum": "HIRING_UP",
+          "hiring_delta": 2
         }
       ],
       "measurement_chain": [
@@ -149,29 +149,29 @@
       "rank": 3
     },
     {
-      "candidate_id": "gwr-alert-5540c624291f",
+      "candidate_id": "gwr-alert-64ee859cf996",
       "signal_type": "GWR_ALERT",
       "objective": "qualified_revenue_growth",
-      "score": 98,
-      "source_generated_at": "2026-12-17T20:35:26.923Z",
+      "score": 103,
+      "source_generated_at": "2026-12-18T00:35:04.926Z",
       "claim_scope": "snapshot_change_only_no_hiring_outcome_inference",
       "text": {
-        "x": "【GWR ALERT】Volga Partners｜AI Evaluator - Senior Music Producers & Audio Engineers (7+ Yrs) | Asia｜新着Signal。日本対象可否・公式求人・鮮度を確認して追跡しています。次の変化もGWRで更新。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gw…",
-        "bluesky": "GWR ALERT｜Volga Partners｜AI Evaluator - Senior Music Producers & Audio Engineers (7+ Yrs) | Asia｜新着Signal。日本対象可否・公式求人・鮮度を確認して継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-5540c624291f&q=Volga+Partner…",
-        "linkedin": "GWR Market Alert Volga Partners｜AI Evaluator - Senior Music Producers & Audio Engineers (7+ Yrs) | Asia｜新着Signal。採用結果の予測ではなく、GWRの検証済み求人スナップショットで確認できた変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-5540c624291f&q=Volga+Partners&intent=general"
+        "x": "【GWR ALERT】Volga Partners｜AI Performance Evaluator, Film, Theatre & Animation | Japanese Language｜前回スナップショット比 +2。日本対象可否・公式求人・鮮度を確認して追跡しています。次の変化もGWRで更新。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_cont…",
+        "bluesky": "GWR ALERT｜Volga Partners｜AI Performance Evaluator, Film, Theatre & Animation | Japanese Language｜前回スナップショット比 +2。日本対象可否・公式求人・鮮度を確認して継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-64ee859cf996&q=Volga+P…",
+        "linkedin": "GWR Market Alert Volga Partners｜AI Performance Evaluator, Film, Theatre & Animation | Japanese Language｜前回スナップショット比 +2。採用結果の予測ではなく、GWRの検証済み求人スナップショットで確認できた変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-64ee859cf996&q=Volga+Partners&intent=general"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-5540c624291f&q=Volga+Partners&intent=general",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-64ee859cf996&q=Volga+Partners&intent=general",
       "evidence": [
         {
-          "job_id": "workable-fc74e728be",
+          "job_id": "workable-37c98116c5",
           "employer": "Volga Partners",
-          "title": "AI Evaluator - Senior Music Producers & Audio Engineers (7+ Yrs) | Asia",
+          "title": "AI Performance Evaluator, Film, Theatre & Animation | Japanese Language",
           "source": "Workable",
-          "official_url": "https://apply.workable.com/j/FC74E728BE",
-          "last_verified_at": "2026-12-17T20:35:03.424Z",
-          "freshness_bucket": "NEW_24H",
-          "hiring_momentum": "STEADY",
-          "hiring_delta": 0
+          "official_url": "https://apply.workable.com/j/37C98116C5",
+          "last_verified_at": "2026-12-18T00:34:38.742Z",
+          "freshness_bucket": "NEW_3D",
+          "hiring_momentum": "HIRING_UP",
+          "hiring_delta": 2
         }
       ],
       "measurement_chain": [
@@ -187,29 +187,29 @@
       "rank": 4
     },
     {
-      "candidate_id": "gwr-open-efb65d3f3972",
+      "candidate_id": "gwr-open-b3e6d5785c27",
       "signal_type": "GWR_OPEN",
       "objective": "qualified_revenue_growth",
-      "score": 91,
-      "source_generated_at": "2026-12-17T20:35:26.923Z",
+      "score": 101,
+      "source_generated_at": "2026-12-18T00:35:04.926Z",
       "claim_scope": "verified_active_structured_facts_only",
       "text": {
-        "x": "【GWR OPEN】Japanese to Chinese Lyrics Evaluator/Annotator｜Welo Global｜Remote, Worldwide。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-efb65d3f39…",
-        "bluesky": "GWR OPEN｜Japanese to Chinese Lyrics Evaluator/Annotator｜Welo Global｜Remote, Worldwide。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-efb65d3f3972&q=Welo+Global&intent=r…",
-        "linkedin": "Global Work Radarで新しい求人Signalを確認。 Japanese to Chinese Lyrics Evaluator/Annotator｜Welo Global｜Remote, Worldwide 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-efb65d3f3972&q=Welo+Global&intent=remote"
+        "x": "【GWR OPEN】Japanese Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator｜Volga Partners｜JP。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content…",
+        "bluesky": "GWR OPEN｜Japanese Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator｜Volga Partners｜JP。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-b3e6d5785c27&q=…",
+        "linkedin": "Global Work Radarで新しい求人Signalを確認。 Japanese Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator｜Volga Partners｜JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-b3e6d5785c27&q=Volga+Partners&intent=remote"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-efb65d3f3972&q=Welo+Global&intent=remote",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-b3e6d5785c27&q=Volga+Partners&intent=remote",
       "evidence": [
         {
-          "job_id": "lever-61d74c8cb81b04a48929bdad",
-          "employer": "Welo Global",
-          "title": "Japanese to Chinese Lyrics Evaluator/Annotator",
-          "source": "Lever / Welo Global",
-          "official_url": "https://jobs.lever.co/weloglobal/e4d35ebc-7a0e-4429-bc70-997a9b0b6318/apply",
-          "last_verified_at": "2026-12-17T20:34:24.548Z",
+          "job_id": "workable-89f4e17e2b",
+          "employer": "Volga Partners",
+          "title": "Japanese Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator",
+          "source": "Workable",
+          "official_url": "https://apply.workable.com/j/89F4E17E2B",
+          "last_verified_at": "2026-12-18T00:34:38.742Z",
           "freshness_bucket": "NEW_24H",
-          "hiring_momentum": "STEADY",
-          "hiring_delta": 0
+          "hiring_momentum": "HIRING_UP",
+          "hiring_delta": 2
         }
       ],
       "measurement_chain": [
@@ -225,29 +225,29 @@
       "rank": 5
     },
     {
-      "candidate_id": "gwr-open-3e448da17f90",
+      "candidate_id": "gwr-open-ff4fb679829e",
       "signal_type": "GWR_OPEN",
       "objective": "qualified_revenue_growth",
-      "score": 91,
-      "source_generated_at": "2026-12-17T20:35:26.923Z",
+      "score": 101,
+      "source_generated_at": "2026-12-18T00:35:04.926Z",
       "claim_scope": "verified_active_structured_facts_only",
       "text": {
-        "x": "【GWR OPEN】Japanese Language, Labor & Payroll HR Compliance Specialist (SME) - AI Evaluator｜Volga Partners｜JP。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_conte…",
-        "bluesky": "GWR OPEN｜Japanese Language, Labor & Payroll HR Compliance Specialist (SME) - AI Evaluator｜Volga Partners｜JP。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-3e448da17f90&…",
-        "linkedin": "Global Work Radarで新しい求人Signalを確認。 Japanese Language, Labor & Payroll HR Compliance Specialist (SME) - AI Evaluator｜Volga Partners｜JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-3e448da17f90&q=Volga+Partners&intent=remote"
+        "x": "【GWR OPEN】Vietnamese Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator｜Volga Partners｜JP。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_conte…",
+        "bluesky": "GWR OPEN｜Vietnamese Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator｜Volga Partners｜JP。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-ff4fb679829e&…",
+        "linkedin": "Global Work Radarで新しい求人Signalを確認。 Vietnamese Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator｜Volga Partners｜JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-ff4fb679829e&q=Volga+Partners&intent=remote"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-3e448da17f90&q=Volga+Partners&intent=remote",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-ff4fb679829e&q=Volga+Partners&intent=remote",
       "evidence": [
         {
-          "job_id": "workable-0ea4e74a88",
+          "job_id": "workable-e7538519cf",
           "employer": "Volga Partners",
-          "title": "Japanese Language, Labor & Payroll HR Compliance Specialist (SME) - AI Evaluator",
+          "title": "Vietnamese Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator",
           "source": "Workable",
-          "official_url": "https://apply.workable.com/j/0EA4E74A88",
-          "last_verified_at": "2026-12-17T20:35:03.424Z",
+          "official_url": "https://apply.workable.com/j/E7538519CF",
+          "last_verified_at": "2026-12-18T00:34:38.742Z",
           "freshness_bucket": "NEW_24H",
-          "hiring_momentum": "STEADY",
-          "hiring_delta": 0
+          "hiring_momentum": "HIRING_UP",
+          "hiring_delta": 2
         }
       ],
       "measurement_chain": [
@@ -263,29 +263,29 @@
       "rank": 6
     },
     {
-      "candidate_id": "gwr-open-0549daaedf46",
+      "candidate_id": "gwr-open-31be3a2d5a3e",
       "signal_type": "GWR_OPEN",
       "objective": "qualified_revenue_growth",
-      "score": 91,
-      "source_generated_at": "2026-12-17T20:35:26.923Z",
+      "score": 101,
+      "source_generated_at": "2026-12-18T00:35:04.926Z",
       "claim_scope": "verified_active_structured_facts_only",
       "text": {
-        "x": "【GWR OPEN】Japanese Language | Legal Subject Matter Expert (SME) - AI Evaluator｜Volga Partners｜JP。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-…",
-        "bluesky": "GWR OPEN｜Japanese Language | Legal Subject Matter Expert (SME) - AI Evaluator｜Volga Partners｜JP。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-0549daaedf46&q=Volga+Part…",
-        "linkedin": "Global Work Radarで新しい求人Signalを確認。 Japanese Language | Legal Subject Matter Expert (SME) - AI Evaluator｜Volga Partners｜JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-0549daaedf46&q=Volga+Partners&intent=remote"
+        "x": "【GWR OPEN】Vietnamese | Labor & Payroll HR Compliance Specialist (SME) - AI Evaluator｜Volga Partners｜JP。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr…",
+        "bluesky": "GWR OPEN｜Vietnamese | Labor & Payroll HR Compliance Specialist (SME) - AI Evaluator｜Volga Partners｜JP。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-31be3a2d5a3e&q=Volg…",
+        "linkedin": "Global Work Radarで新しい求人Signalを確認。 Vietnamese | Labor & Payroll HR Compliance Specialist (SME) - AI Evaluator｜Volga Partners｜JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-31be3a2d5a3e&q=Volga+Partners&intent=remote"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-0549daaedf46&q=Volga+Partners&intent=remote",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-31be3a2d5a3e&q=Volga+Partners&intent=remote",
       "evidence": [
         {
-          "job_id": "workable-f2978f453a",
+          "job_id": "workable-1a5ec1b8e6",
           "employer": "Volga Partners",
-          "title": "Japanese Language | Legal Subject Matter Expert (SME) - AI Evaluator",
+          "title": "Vietnamese | Labor & Payroll HR Compliance Specialist (SME) - AI Evaluator",
           "source": "Workable",
-          "official_url": "https://apply.workable.com/j/F2978F453A",
-          "last_verified_at": "2026-12-17T20:35:03.424Z",
+          "official_url": "https://apply.workable.com/j/1A5EC1B8E6",
+          "last_verified_at": "2026-12-18T00:34:38.742Z",
           "freshness_bucket": "NEW_24H",
-          "hiring_momentum": "STEADY",
-          "hiring_delta": 0
+          "hiring_momentum": "HIRING_UP",
+          "hiring_delta": 2
         }
       ],
       "measurement_chain": [
@@ -301,29 +301,29 @@
       "rank": 7
     },
     {
-      "candidate_id": "gwr-open-0c73b257be3a",
+      "candidate_id": "gwr-open-1cde3abbdf74",
       "signal_type": "GWR_OPEN",
       "objective": "qualified_revenue_growth",
-      "score": 91,
-      "source_generated_at": "2026-12-17T20:35:26.923Z",
+      "score": 96,
+      "source_generated_at": "2026-12-18T00:35:04.926Z",
       "claim_scope": "verified_active_structured_facts_only",
       "text": {
-        "x": "【GWR OPEN】AI Evaluator - Senior Music Producers & Audio Engineers (7+ Yrs) | Asia｜Volga Partners｜JP。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-op…",
-        "bluesky": "GWR OPEN｜AI Evaluator - Senior Music Producers & Audio Engineers (7+ Yrs) | Asia｜Volga Partners｜JP。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-0c73b257be3a&q=Volga+P…",
-        "linkedin": "Global Work Radarで新しい求人Signalを確認。 AI Evaluator - Senior Music Producers & Audio Engineers (7+ Yrs) | Asia｜Volga Partners｜JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-0c73b257be3a&q=Volga+Partners&intent=remote"
+        "x": "【GWR OPEN】AI Performance Evaluator, Film, Theatre & Animation | Japanese Language｜Volga Partners｜JP。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-op…",
+        "bluesky": "GWR OPEN｜AI Performance Evaluator, Film, Theatre & Animation | Japanese Language｜Volga Partners｜JP。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-1cde3abbdf74&q=Volga+P…",
+        "linkedin": "Global Work Radarで新しい求人Signalを確認。 AI Performance Evaluator, Film, Theatre & Animation | Japanese Language｜Volga Partners｜JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-1cde3abbdf74&q=Volga+Partners&intent=remote"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-0c73b257be3a&q=Volga+Partners&intent=remote",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-1cde3abbdf74&q=Volga+Partners&intent=remote",
       "evidence": [
         {
-          "job_id": "workable-fc74e728be",
+          "job_id": "workable-37c98116c5",
           "employer": "Volga Partners",
-          "title": "AI Evaluator - Senior Music Producers & Audio Engineers (7+ Yrs) | Asia",
+          "title": "AI Performance Evaluator, Film, Theatre & Animation | Japanese Language",
           "source": "Workable",
-          "official_url": "https://apply.workable.com/j/FC74E728BE",
-          "last_verified_at": "2026-12-17T20:35:03.424Z",
-          "freshness_bucket": "NEW_24H",
-          "hiring_momentum": "STEADY",
-          "hiring_delta": 0
+          "official_url": "https://apply.workable.com/j/37C98116C5",
+          "last_verified_at": "2026-12-18T00:34:38.742Z",
+          "freshness_bucket": "NEW_3D",
+          "hiring_momentum": "HIRING_UP",
+          "hiring_delta": 2
         }
       ],
       "measurement_chain": [
@@ -339,29 +339,29 @@
       "rank": 8
     },
     {
-      "candidate_id": "gwr-open-14725009b150",
+      "candidate_id": "gwr-open-2349acd62335",
       "signal_type": "GWR_OPEN",
       "objective": "qualified_revenue_growth",
-      "score": 91,
-      "source_generated_at": "2026-12-17T20:35:26.923Z",
+      "score": 96,
+      "source_generated_at": "2026-12-18T00:35:04.926Z",
       "claim_scope": "verified_active_structured_facts_only",
       "text": {
-        "x": "【GWR OPEN】AI Evaluator - Musicologists, Music Theorists & Researchers (3-7 Yrs) | Asia｜Volga Partners｜JP。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=g…",
-        "bluesky": "GWR OPEN｜AI Evaluator - Musicologists, Music Theorists & Researchers (3-7 Yrs) | Asia｜Volga Partners｜JP。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-14725009b150&q=Vo…",
-        "linkedin": "Global Work Radarで新しい求人Signalを確認。 AI Evaluator - Musicologists, Music Theorists & Researchers (3-7 Yrs) | Asia｜Volga Partners｜JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-14725009b150&q=Volga+Partners&intent=remote"
+        "x": "【GWR OPEN】AI Performance Evaluator, Film, Theatre & Animation | Korean Language｜Volga Partners｜JP。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open…",
+        "bluesky": "GWR OPEN｜AI Performance Evaluator, Film, Theatre & Animation | Korean Language｜Volga Partners｜JP。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-2349acd62335&q=Volga+Par…",
+        "linkedin": "Global Work Radarで新しい求人Signalを確認。 AI Performance Evaluator, Film, Theatre & Animation | Korean Language｜Volga Partners｜JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-2349acd62335&q=Volga+Partners&intent=remote"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-14725009b150&q=Volga+Partners&intent=remote",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-2349acd62335&q=Volga+Partners&intent=remote",
       "evidence": [
         {
-          "job_id": "workable-9cb8c04365",
+          "job_id": "workable-e4b563178f",
           "employer": "Volga Partners",
-          "title": "AI Evaluator - Musicologists, Music Theorists & Researchers (3-7 Yrs) | Asia",
+          "title": "AI Performance Evaluator, Film, Theatre & Animation | Korean Language",
           "source": "Workable",
-          "official_url": "https://apply.workable.com/j/9CB8C04365",
-          "last_verified_at": "2026-12-17T20:35:03.424Z",
-          "freshness_bucket": "NEW_24H",
-          "hiring_momentum": "STEADY",
-          "hiring_delta": 0
+          "official_url": "https://apply.workable.com/j/E4B563178F",
+          "last_verified_at": "2026-12-18T00:34:38.742Z",
+          "freshness_bucket": "NEW_3D",
+          "hiring_momentum": "HIRING_UP",
+          "hiring_delta": 2
         }
       ],
       "measurement_chain": [
@@ -377,29 +377,29 @@
       "rank": 9
     },
     {
-      "candidate_id": "gwr-open-adfd991d9246",
+      "candidate_id": "gwr-open-59f9af170285",
       "signal_type": "GWR_OPEN",
       "objective": "qualified_revenue_growth",
-      "score": 91,
-      "source_generated_at": "2026-12-17T20:35:26.923Z",
+      "score": 96,
+      "source_generated_at": "2026-12-18T00:35:04.926Z",
       "claim_scope": "verified_active_structured_facts_only",
       "text": {
-        "x": "【GWR OPEN】Japanese Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator｜Volga Partners｜JP。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content…",
-        "bluesky": "GWR OPEN｜Japanese Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator｜Volga Partners｜JP。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-adfd991d9246&q=…",
-        "linkedin": "Global Work Radarで新しい求人Signalを確認。 Japanese Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator｜Volga Partners｜JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-adfd991d9246&q=Volga+Partners&intent=remote"
+        "x": "【GWR OPEN】Vietnam Corporate & Legal Specialist (SME) - AI Evaluator, Vietnamese｜Volga Partners｜JP。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open…",
+        "bluesky": "GWR OPEN｜Vietnam Corporate & Legal Specialist (SME) - AI Evaluator, Vietnamese｜Volga Partners｜JP。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-59f9af170285&q=Volga+Par…",
+        "linkedin": "Global Work Radarで新しい求人Signalを確認。 Vietnam Corporate & Legal Specialist (SME) - AI Evaluator, Vietnamese｜Volga Partners｜JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-59f9af170285&q=Volga+Partners&intent=remote"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-adfd991d9246&q=Volga+Partners&intent=remote",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-59f9af170285&q=Volga+Partners&intent=remote",
       "evidence": [
         {
-          "job_id": "workable-89f4e17e2b",
+          "job_id": "workable-9fc78305f6",
           "employer": "Volga Partners",
-          "title": "Japanese Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator",
+          "title": "Vietnam Corporate & Legal Specialist (SME) - AI Evaluator, Vietnamese",
           "source": "Workable",
-          "official_url": "https://apply.workable.com/j/89F4E17E2B",
-          "last_verified_at": "2026-12-17T20:35:03.424Z",
-          "freshness_bucket": "NEW_24H",
-          "hiring_momentum": "STEADY",
-          "hiring_delta": 0
+          "official_url": "https://apply.workable.com/j/9FC78305F6",
+          "last_verified_at": "2026-12-18T00:34:38.742Z",
+          "freshness_bucket": "NEW_3D",
+          "hiring_momentum": "HIRING_UP",
+          "hiring_delta": 2
         }
       ],
       "measurement_chain": [
@@ -413,6 +413,137 @@
       "publish_state": "CANDIDATE_NOT_PUBLISHED",
       "channel_rule": "GWR_CHANNEL_ONLY",
       "rank": 10
+    },
+    {
+      "candidate_id": "gwr-shift-efce07f50c79",
+      "signal_type": "GWR_SHIFT",
+      "objective": "qualified_revenue_growth",
+      "score": 86,
+      "source_generated_at": "2026-12-18T00:35:04.926Z",
+      "claim_scope": "verified_inventory_snapshot_delta_only",
+      "text": {
+        "x": "【GWR SHIFT】Volga Partners：GWR確認求人 16→18（+2）。採用成否の予測ではなく、検証済み公開求人のスナップショット変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-shift-efce07f50c79&q=Volga+Partners&intent=general",
+        "bluesky": "GWR SHIFT｜Volga Partners：GWR確認求人 16→18（+2）。検証済み公開求人のスナップショット変化として継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-shift-efce07f50c79&q=Volga+Partners&intent=general",
+        "linkedin": "GWR Market Shift Volga Partners：GWR確認求人 16→18（+2）。企業の採用意欲や採用成否を断定せず、VERIFIED ACTIVE求人の差分として追跡します。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-shift-efce07f50c79&q=Volga+Partners&intent=general"
+      },
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-shift-efce07f50c79&q=Volga+Partners&intent=general",
+      "evidence": [
+        {
+          "job_id": "workable-3ac21912d3",
+          "employer": "Volga Partners",
+          "title": "Finance & Insurance SME - Financial Advisor, Managers & Investment Analyst | T1",
+          "source": "Workable",
+          "official_url": "https://apply.workable.com/j/3AC21912D3",
+          "last_verified_at": "2026-12-18T00:34:38.742Z",
+          "freshness_bucket": "LONG_RUNNING",
+          "hiring_momentum": "HIRING_UP",
+          "hiring_delta": 2
+        },
+        {
+          "job_id": "workable-9a2873454d",
+          "employer": "Volga Partners",
+          "title": "AI Evaluators, T1 | Finance & Insurance SME - Customer Service Reps",
+          "source": "Workable",
+          "official_url": "https://apply.workable.com/j/9A2873454D",
+          "last_verified_at": "2026-12-18T00:34:38.742Z",
+          "freshness_bucket": "LONG_RUNNING",
+          "hiring_momentum": "HIRING_UP",
+          "hiring_delta": 2
+        },
+        {
+          "job_id": "workable-c34ce30e92",
+          "employer": "Volga Partners",
+          "title": "AI Evaluators, T1 | Real Estate SME - Real Estate Agent/Broker",
+          "source": "Workable",
+          "official_url": "https://apply.workable.com/j/C34CE30E92",
+          "last_verified_at": "2026-12-18T00:34:38.742Z",
+          "freshness_bucket": "LONG_RUNNING",
+          "hiring_momentum": "HIRING_UP",
+          "hiring_delta": 2
+        },
+        {
+          "job_id": "workable-5ef8a1a755",
+          "employer": "Volga Partners",
+          "title": "Professional & Technical SME | AI Evaluator | T1",
+          "source": "Workable",
+          "official_url": "https://apply.workable.com/j/5EF8A1A755",
+          "last_verified_at": "2026-12-18T00:34:38.742Z",
+          "freshness_bucket": "LONG_RUNNING",
+          "hiring_momentum": "HIRING_UP",
+          "hiring_delta": 2
+        }
+      ],
+      "measurement_chain": [
+        "social_publish",
+        "gwr_visit",
+        "gwr_return_visit",
+        "gwr_search",
+        "gwr_buyer_reaction",
+        "gwr_official_apply_click"
+      ],
+      "publish_state": "CANDIDATE_NOT_PUBLISHED",
+      "channel_rule": "GWR_CHANNEL_ONLY",
+      "rank": 11
+    },
+    {
+      "candidate_id": "gwr-shift-204385f2253c",
+      "signal_type": "GWR_SHIFT",
+      "objective": "qualified_revenue_growth",
+      "score": 80,
+      "source_generated_at": "2026-12-18T00:35:04.926Z",
+      "claim_scope": "verified_inventory_snapshot_delta_only",
+      "text": {
+        "x": "【GWR SHIFT】QSimulate：GWR確認求人 2→3（+1）。採用成否の予測ではなく、検証済み公開求人のスナップショット変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-shift-204385f2253c&q=QSimulate&intent=general",
+        "bluesky": "GWR SHIFT｜QSimulate：GWR確認求人 2→3（+1）。検証済み公開求人のスナップショット変化として継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-shift-204385f2253c&q=QSimulate&intent=general",
+        "linkedin": "GWR Market Shift QSimulate：GWR確認求人 2→3（+1）。企業の採用意欲や採用成否を断定せず、VERIFIED ACTIVE求人の差分として追跡します。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-shift-204385f2253c&q=QSimulate&intent=general"
+      },
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-shift-204385f2253c&q=QSimulate&intent=general",
+      "evidence": [
+        {
+          "job_id": "workable-752123f8bc",
+          "employer": "QSimulate",
+          "title": "Engineer",
+          "source": "Workable",
+          "official_url": "https://apply.workable.com/j/752123F8BC",
+          "last_verified_at": "2026-12-18T00:34:38.742Z",
+          "freshness_bucket": "NEW_3D",
+          "hiring_momentum": "HIRING_UP",
+          "hiring_delta": 1
+        },
+        {
+          "job_id": "workable-279ef1b006",
+          "employer": "QSimulate",
+          "title": "Scientist",
+          "source": "Workable",
+          "official_url": "https://apply.workable.com/j/279EF1B006",
+          "last_verified_at": "2026-12-18T00:34:38.742Z",
+          "freshness_bucket": "NEW_3D",
+          "hiring_momentum": "HIRING_UP",
+          "hiring_delta": 1
+        },
+        {
+          "job_id": "workable-332479285b",
+          "employer": "QSimulate",
+          "title": "Staff Sales Engineer",
+          "source": "Workable",
+          "official_url": "https://apply.workable.com/j/332479285B",
+          "last_verified_at": "2026-12-18T00:34:38.742Z",
+          "freshness_bucket": "NEW_24H",
+          "hiring_momentum": "HIRING_UP",
+          "hiring_delta": 1
+        }
+      ],
+      "measurement_chain": [
+        "social_publish",
+        "gwr_visit",
+        "gwr_return_visit",
+        "gwr_search",
+        "gwr_buyer_reaction",
+        "gwr_official_apply_click"
+      ],
+      "publish_state": "CANDIDATE_NOT_PUBLISHED",
+      "channel_rule": "GWR_CHANNEL_ONLY",
+      "rank": 12
     }
   ]
 }
