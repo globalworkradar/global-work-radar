@@ -1,0 +1,46 @@
+name: GWR Live Freshness Watchdog
+
+# Independent of collection and of the deploy bridge on purpose. The
+# November stall stayed invisible for 25 days because the only
+# freshness readback lived inside the collection workflow, ran with
+# continue-on-error, and never ran at all once collection stopped.
+# This job only reads numbers: the snapshot timestamp, the record
+# count and the exact bytes the public site serves, compared with
+# the repository. Stale or divergent data fails the run.
+#
+# Hourly at :47 — after the bridge's :32 slot — because GitHub
+# throttles and sometimes skips scheduled runs; an hourly schedule
+# still lands several real checks a day. Failure mail depends on
+# each watcher's GitHub notification settings, but the run itself
+# goes red either way.
+
+on:
+  schedule:
+    - cron: '47 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: gwr-live-freshness-watchdog
+  cancel-in-progress: true
+
+jobs:
+  check-live-numbers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout canonical GWR
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Compare live numbers with the repository
+        run: node scripts/check-live-freshness.mjs --repo data/verified-jobs.json
