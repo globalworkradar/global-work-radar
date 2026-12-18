@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T05:25:36.594Z",
-  "source_generated_at": "2026-12-18T05:25:36.443Z",
+  "generated_at": "2026-12-18T15:02:44.731Z",
+  "source_generated_at": "2026-12-18T15:02:44.530Z",
   "brand": "Global Work Radar",
   "purpose": "Turn verified market changes into GWR-owned traffic, explicit buyer-reaction evidence, and revenue opportunities without fabricating publication state.",
   "channel_policy": "GWR_CHANNEL_ONLY",
@@ -32,32 +32,32 @@
     ],
     "revenue_first": true
   },
-  "candidate_count": 11,
+  "candidate_count": 12,
   "candidates": [
     {
-      "candidate_id": "gwr-alert-1cac7ebe094b",
+      "candidate_id": "gwr-alert-d89669c53426",
       "signal_type": "GWR_ALERT",
       "objective": "qualified_revenue_growth",
-      "score": 99,
-      "source_generated_at": "2026-12-18T05:25:36.443Z",
+      "score": 104,
+      "source_generated_at": "2026-12-18T15:02:44.530Z",
       "claim_scope": "snapshot_change_only_no_hiring_outcome_inference",
       "text": {
-        "x": "【GWR ALERT】Sakana AI｜Defense Team Assistant & Operations Coordinator｜前回スナップショット比 +1。日本対象可否・公式求人・鮮度を確認して追跡しています。次の変化もGWRで更新。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-1cac7ebe094b&q=…",
-        "bluesky": "GWR ALERT｜Sakana AI｜Defense Team Assistant & Operations Coordinator｜前回スナップショット比 +1。日本対象可否・公式求人・鮮度を確認して継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-1cac7ebe094b&q=Sakana+AI&intent=general",
-        "linkedin": "GWR Market Alert Sakana AI｜Defense Team Assistant & Operations Coordinator｜前回スナップショット比 +1。採用結果の予測ではなく、GWRの検証済み求人スナップショットで確認できた変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-1cac7ebe094b&q=Sakana+AI&intent=general"
+        "x": "【GWR ALERT】Maker Lab｜Senior Marketing Analyst (Audience Insights)｜GWR観測内で新規Employer Signal。日本対象可否・公式求人・鮮度を確認して追跡しています。次の変化もGWRで更新。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-d89669c5…",
+        "bluesky": "GWR ALERT｜Maker Lab｜Senior Marketing Analyst (Audience Insights)｜GWR観測内で新規Employer Signal。日本対象可否・公式求人・鮮度を確認して継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-d89669c53426&q=Maker+Lab&intent=general",
+        "linkedin": "GWR Market Alert Maker Lab｜Senior Marketing Analyst (Audience Insights)｜GWR観測内で新規Employer Signal。採用結果の予測ではなく、GWRの検証済み求人スナップショットで確認できた変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-d89669c53426&q=Maker+Lab&intent=general"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-1cac7ebe094b&q=Sakana+AI&intent=general",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-d89669c53426&q=Maker+Lab&intent=general",
       "evidence": [
         {
-          "job_id": "workable-c8a661b60a",
-          "employer": "Sakana AI",
-          "title": "Defense Team Assistant & Operations Coordinator",
+          "job_id": "workable-802626d3b1",
+          "employer": "Maker Lab",
+          "title": "Senior Marketing Analyst (Audience Insights)",
           "source": "Workable",
-          "official_url": "https://apply.workable.com/j/C8A661B60A",
-          "last_verified_at": "2026-12-18T05:25:21.255Z",
+          "official_url": "https://apply.workable.com/j/802626D3B1",
+          "last_verified_at": "2026-12-18T15:02:25.538Z",
           "freshness_bucket": "NEW_24H",
-          "hiring_momentum": "HIRING_UP",
-          "hiring_delta": 1
+          "hiring_momentum": "NEW_EMPLOYER_SIGNAL",
+          "hiring_delta": 2
         }
       ],
       "measurement_chain": [
@@ -73,29 +73,29 @@
       "rank": 1
     },
     {
-      "candidate_id": "gwr-alert-43ad1cea83f0",
+      "candidate_id": "gwr-alert-c0d3cb07b4ec",
       "signal_type": "GWR_ALERT",
       "objective": "qualified_revenue_growth",
-      "score": 98,
-      "source_generated_at": "2026-12-18T05:25:36.443Z",
+      "score": 104,
+      "source_generated_at": "2026-12-18T15:02:44.530Z",
       "claim_scope": "snapshot_change_only_no_hiring_outcome_inference",
       "text": {
-        "x": "【GWR ALERT】Welo Global｜Japanese to Chinese Lyrics Evaluator/Annotator｜新着Signal。日本対象可否・公式求人・鮮度を確認して追跡しています。次の変化もGWRで更新。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-43ad1cea83f0&q=Welo+…",
-        "bluesky": "GWR ALERT｜Welo Global｜Japanese to Chinese Lyrics Evaluator/Annotator｜新着Signal。日本対象可否・公式求人・鮮度を確認して継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-43ad1cea83f0&q=Welo+Global&intent=general",
-        "linkedin": "GWR Market Alert Welo Global｜Japanese to Chinese Lyrics Evaluator/Annotator｜新着Signal。採用結果の予測ではなく、GWRの検証済み求人スナップショットで確認できた変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-43ad1cea83f0&q=Welo+Global&intent=general"
+        "x": "【GWR ALERT】Maker Lab｜Senior Marketing Specialist (eCommerce Marketing)｜GWR観測内で新規Employer Signal。日本対象可否・公式求人・鮮度を確認して追跡しています。次の変化もGWRで更新。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-c0d…",
+        "bluesky": "GWR ALERT｜Maker Lab｜Senior Marketing Specialist (eCommerce Marketing)｜GWR観測内で新規Employer Signal。日本対象可否・公式求人・鮮度を確認して継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-c0d3cb07b4ec&q=Maker+Lab&intent=general",
+        "linkedin": "GWR Market Alert Maker Lab｜Senior Marketing Specialist (eCommerce Marketing)｜GWR観測内で新規Employer Signal。採用結果の予測ではなく、GWRの検証済み求人スナップショットで確認できた変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-c0d3cb07b4ec&q=Maker+Lab&intent=general"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-43ad1cea83f0&q=Welo+Global&intent=general",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-c0d3cb07b4ec&q=Maker+Lab&intent=general",
       "evidence": [
         {
-          "job_id": "lever-61d74c8cb81b04a48929bdad",
-          "employer": "Welo Global",
-          "title": "Japanese to Chinese Lyrics Evaluator/Annotator",
-          "source": "Lever / Welo Global",
-          "official_url": "https://jobs.lever.co/weloglobal/e4d35ebc-7a0e-4429-bc70-997a9b0b6318/apply",
-          "last_verified_at": "2026-12-18T05:24:49.010Z",
+          "job_id": "workable-ff461d7134",
+          "employer": "Maker Lab",
+          "title": "Senior Marketing Specialist (eCommerce Marketing)",
+          "source": "Workable",
+          "official_url": "https://apply.workable.com/j/FF461D7134",
+          "last_verified_at": "2026-12-18T15:02:25.538Z",
           "freshness_bucket": "NEW_24H",
-          "hiring_momentum": "STEADY",
-          "hiring_delta": 0
+          "hiring_momentum": "NEW_EMPLOYER_SIGNAL",
+          "hiring_delta": 2
         }
       ],
       "measurement_chain": [
@@ -111,29 +111,29 @@
       "rank": 2
     },
     {
-      "candidate_id": "gwr-alert-21d3b581e98c",
+      "candidate_id": "gwr-alert-941598a22623",
       "signal_type": "GWR_ALERT",
       "objective": "qualified_revenue_growth",
-      "score": 98,
-      "source_generated_at": "2026-12-18T05:25:36.443Z",
+      "score": 99,
+      "source_generated_at": "2026-12-18T15:02:44.530Z",
       "claim_scope": "snapshot_change_only_no_hiring_outcome_inference",
       "text": {
-        "x": "【GWR ALERT】Volga Partners｜Vietnamese Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator｜新着Signal。日本対象可否・公式求人・鮮度を確認して追跡しています。次の変化もGWRで更新。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_c…",
-        "bluesky": "GWR ALERT｜Volga Partners｜Vietnamese Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator｜新着Signal。日本対象可否・公式求人・鮮度を確認して継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-21d3b581e98c&q=Volg…",
-        "linkedin": "GWR Market Alert Volga Partners｜Vietnamese Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator｜新着Signal。採用結果の予測ではなく、GWRの検証済み求人スナップショットで確認できた変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-21d3b581e98c&q=Volga+Partners&intent=general"
+        "x": "【GWR ALERT】Sakana AI｜Defense Team Assistant & Operations Coordinator｜前回スナップショット比 +1。日本対象可否・公式求人・鮮度を確認して追跡しています。次の変化もGWRで更新。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-941598a22623&q=…",
+        "bluesky": "GWR ALERT｜Sakana AI｜Defense Team Assistant & Operations Coordinator｜前回スナップショット比 +1。日本対象可否・公式求人・鮮度を確認して継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-941598a22623&q=Sakana+AI&intent=general",
+        "linkedin": "GWR Market Alert Sakana AI｜Defense Team Assistant & Operations Coordinator｜前回スナップショット比 +1。採用結果の予測ではなく、GWRの検証済み求人スナップショットで確認できた変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-941598a22623&q=Sakana+AI&intent=general"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-21d3b581e98c&q=Volga+Partners&intent=general",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-941598a22623&q=Sakana+AI&intent=general",
       "evidence": [
         {
-          "job_id": "workable-e7538519cf",
-          "employer": "Volga Partners",
-          "title": "Vietnamese Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator",
+          "job_id": "workable-c8a661b60a",
+          "employer": "Sakana AI",
+          "title": "Defense Team Assistant & Operations Coordinator",
           "source": "Workable",
-          "official_url": "https://apply.workable.com/j/E7538519CF",
-          "last_verified_at": "2026-12-18T05:25:21.255Z",
+          "official_url": "https://apply.workable.com/j/C8A661B60A",
+          "last_verified_at": "2026-12-18T15:02:25.538Z",
           "freshness_bucket": "NEW_24H",
-          "hiring_momentum": "HIRING_DOWN",
-          "hiring_delta": -2
+          "hiring_momentum": "HIRING_UP",
+          "hiring_delta": 1
         }
       ],
       "measurement_chain": [
@@ -149,29 +149,29 @@
       "rank": 3
     },
     {
-      "candidate_id": "gwr-alert-367f73774875",
+      "candidate_id": "gwr-alert-26f2ac7b39c2",
       "signal_type": "GWR_ALERT",
       "objective": "qualified_revenue_growth",
-      "score": 98,
-      "source_generated_at": "2026-12-18T05:25:36.443Z",
+      "score": 99,
+      "source_generated_at": "2026-12-18T15:02:44.530Z",
       "claim_scope": "snapshot_change_only_no_hiring_outcome_inference",
       "text": {
-        "x": "【GWR ALERT】Volga Partners｜Vietnamese | Labor & Payroll HR Compliance Specialist (SME) - AI Evaluator｜新着Signal。日本対象可否・公式求人・鮮度を確認して追跡しています。次の変化もGWRで更新。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content…",
-        "bluesky": "GWR ALERT｜Volga Partners｜Vietnamese | Labor & Payroll HR Compliance Specialist (SME) - AI Evaluator｜新着Signal。日本対象可否・公式求人・鮮度を確認して継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-367f73774875&q=Volga+Part…",
-        "linkedin": "GWR Market Alert Volga Partners｜Vietnamese | Labor & Payroll HR Compliance Specialist (SME) - AI Evaluator｜新着Signal。採用結果の予測ではなく、GWRの検証済み求人スナップショットで確認できた変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-367f73774875&q=Volga+Partners&intent=general"
+        "x": "【GWR ALERT】Mercari, inc.｜Sales Planning Specialist - Mercari Marketplace｜前回スナップショット比 +1。日本対象可否・公式求人・鮮度を確認して追跡しています。次の変化もGWRで更新。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-26f2ac7b39c…",
+        "bluesky": "GWR ALERT｜Mercari, inc.｜Sales Planning Specialist - Mercari Marketplace｜前回スナップショット比 +1。日本対象可否・公式求人・鮮度を確認して継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-26f2ac7b39c2&q=Mercari%2C+inc.&intent=general",
+        "linkedin": "GWR Market Alert Mercari, inc.｜Sales Planning Specialist - Mercari Marketplace｜前回スナップショット比 +1。採用結果の予測ではなく、GWRの検証済み求人スナップショットで確認できた変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-26f2ac7b39c2&q=Mercari%2C+inc.&intent=general"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-367f73774875&q=Volga+Partners&intent=general",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-26f2ac7b39c2&q=Mercari%2C+inc.&intent=general",
       "evidence": [
         {
-          "job_id": "workable-1a5ec1b8e6",
-          "employer": "Volga Partners",
-          "title": "Vietnamese | Labor & Payroll HR Compliance Specialist (SME) - AI Evaluator",
+          "job_id": "workable-24889c6c5a",
+          "employer": "Mercari, inc.",
+          "title": "Sales Planning Specialist - Mercari Marketplace",
           "source": "Workable",
-          "official_url": "https://apply.workable.com/j/1A5EC1B8E6",
-          "last_verified_at": "2026-12-18T05:25:21.255Z",
+          "official_url": "https://apply.workable.com/j/24889C6C5A",
+          "last_verified_at": "2026-12-18T15:02:25.538Z",
           "freshness_bucket": "NEW_24H",
-          "hiring_momentum": "HIRING_DOWN",
-          "hiring_delta": -2
+          "hiring_momentum": "HIRING_UP",
+          "hiring_delta": 1
         }
       ],
       "measurement_chain": [
@@ -187,29 +187,29 @@
       "rank": 4
     },
     {
-      "candidate_id": "gwr-open-8fd138b9c8c4",
+      "candidate_id": "gwr-open-b43c90c71b4b",
       "signal_type": "GWR_OPEN",
       "objective": "qualified_revenue_growth",
-      "score": 92,
-      "source_generated_at": "2026-12-18T05:25:36.443Z",
+      "score": 97,
+      "source_generated_at": "2026-12-18T15:02:44.530Z",
       "claim_scope": "verified_active_structured_facts_only",
       "text": {
-        "x": "【GWR OPEN】Defense Team Assistant & Operations Coordinator｜Sakana AI｜港区麻布台1-3-1 麻布台ヒルズ森JPタワー22F, Tokyo, JP。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=…",
-        "bluesky": "GWR OPEN｜Defense Team Assistant & Operations Coordinator｜Sakana AI｜港区麻布台1-3-1 麻布台ヒルズ森JPタワー22F, Tokyo, JP。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-8fd138b9c8c4&q=S…",
-        "linkedin": "Global Work Radarで新しい求人Signalを確認。 Defense Team Assistant & Operations Coordinator｜Sakana AI｜港区麻布台1-3-1 麻布台ヒルズ森JPタワー22F, Tokyo, JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-8fd138b9c8c4&q=Sakana+AI&intent=general"
+        "x": "【GWR OPEN】Senior Marketing Analyst (Audience Insights)｜Maker Lab｜Tokyo, Tokyo, JP。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-b43c90c71b4b&q=…",
+        "bluesky": "GWR OPEN｜Senior Marketing Analyst (Audience Insights)｜Maker Lab｜Tokyo, Tokyo, JP。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-b43c90c71b4b&q=Maker+Lab&intent=general",
+        "linkedin": "Global Work Radarで新しい求人Signalを確認。 Senior Marketing Analyst (Audience Insights)｜Maker Lab｜Tokyo, Tokyo, JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-b43c90c71b4b&q=Maker+Lab&intent=general"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-8fd138b9c8c4&q=Sakana+AI&intent=general",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-b43c90c71b4b&q=Maker+Lab&intent=general",
       "evidence": [
         {
-          "job_id": "workable-c8a661b60a",
-          "employer": "Sakana AI",
-          "title": "Defense Team Assistant & Operations Coordinator",
+          "job_id": "workable-802626d3b1",
+          "employer": "Maker Lab",
+          "title": "Senior Marketing Analyst (Audience Insights)",
           "source": "Workable",
-          "official_url": "https://apply.workable.com/j/C8A661B60A",
-          "last_verified_at": "2026-12-18T05:25:21.255Z",
+          "official_url": "https://apply.workable.com/j/802626D3B1",
+          "last_verified_at": "2026-12-18T15:02:25.538Z",
           "freshness_bucket": "NEW_24H",
-          "hiring_momentum": "HIRING_UP",
-          "hiring_delta": 1
+          "hiring_momentum": "NEW_EMPLOYER_SIGNAL",
+          "hiring_delta": 2
         }
       ],
       "measurement_chain": [
@@ -225,29 +225,29 @@
       "rank": 5
     },
     {
-      "candidate_id": "gwr-open-eb02f1a68deb",
+      "candidate_id": "gwr-open-e6eed2bd1214",
       "signal_type": "GWR_OPEN",
       "objective": "qualified_revenue_growth",
-      "score": 91,
-      "source_generated_at": "2026-12-18T05:25:36.443Z",
+      "score": 97,
+      "source_generated_at": "2026-12-18T15:02:44.530Z",
       "claim_scope": "verified_active_structured_facts_only",
       "text": {
-        "x": "【GWR OPEN】Japanese to Chinese Lyrics Evaluator/Annotator｜Welo Global｜Remote, Worldwide。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-eb02f1a68d…",
-        "bluesky": "GWR OPEN｜Japanese to Chinese Lyrics Evaluator/Annotator｜Welo Global｜Remote, Worldwide。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-eb02f1a68deb&q=Welo+Global&intent=r…",
-        "linkedin": "Global Work Radarで新しい求人Signalを確認。 Japanese to Chinese Lyrics Evaluator/Annotator｜Welo Global｜Remote, Worldwide 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-eb02f1a68deb&q=Welo+Global&intent=remote"
+        "x": "【GWR OPEN】Senior Marketing Specialist (eCommerce Marketing)｜Maker Lab｜Tokyo, Tokyo, JP。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-e6eed2bd12…",
+        "bluesky": "GWR OPEN｜Senior Marketing Specialist (eCommerce Marketing)｜Maker Lab｜Tokyo, Tokyo, JP。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-e6eed2bd1214&q=Maker+Lab&intent=gen…",
+        "linkedin": "Global Work Radarで新しい求人Signalを確認。 Senior Marketing Specialist (eCommerce Marketing)｜Maker Lab｜Tokyo, Tokyo, JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-e6eed2bd1214&q=Maker+Lab&intent=general"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-eb02f1a68deb&q=Welo+Global&intent=remote",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-e6eed2bd1214&q=Maker+Lab&intent=general",
       "evidence": [
         {
-          "job_id": "lever-61d74c8cb81b04a48929bdad",
-          "employer": "Welo Global",
-          "title": "Japanese to Chinese Lyrics Evaluator/Annotator",
-          "source": "Lever / Welo Global",
-          "official_url": "https://jobs.lever.co/weloglobal/e4d35ebc-7a0e-4429-bc70-997a9b0b6318/apply",
-          "last_verified_at": "2026-12-18T05:24:49.010Z",
+          "job_id": "workable-ff461d7134",
+          "employer": "Maker Lab",
+          "title": "Senior Marketing Specialist (eCommerce Marketing)",
+          "source": "Workable",
+          "official_url": "https://apply.workable.com/j/FF461D7134",
+          "last_verified_at": "2026-12-18T15:02:25.538Z",
           "freshness_bucket": "NEW_24H",
-          "hiring_momentum": "STEADY",
-          "hiring_delta": 0
+          "hiring_momentum": "NEW_EMPLOYER_SIGNAL",
+          "hiring_delta": 2
         }
       ],
       "measurement_chain": [
@@ -263,29 +263,29 @@
       "rank": 6
     },
     {
-      "candidate_id": "gwr-open-ddbc6b7ec085",
+      "candidate_id": "gwr-open-6490849a0ed2",
       "signal_type": "GWR_OPEN",
       "objective": "qualified_revenue_growth",
-      "score": 91,
-      "source_generated_at": "2026-12-18T05:25:36.443Z",
+      "score": 92,
+      "source_generated_at": "2026-12-18T15:02:44.530Z",
       "claim_scope": "verified_active_structured_facts_only",
       "text": {
-        "x": "【GWR OPEN】Vietnamese Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator｜Volga Partners｜JP。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_conte…",
-        "bluesky": "GWR OPEN｜Vietnamese Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator｜Volga Partners｜JP。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-ddbc6b7ec085&…",
-        "linkedin": "Global Work Radarで新しい求人Signalを確認。 Vietnamese Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator｜Volga Partners｜JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-ddbc6b7ec085&q=Volga+Partners&intent=remote"
+        "x": "【GWR OPEN】Defense Team Assistant & Operations Coordinator｜Sakana AI｜港区麻布台1-3-1 麻布台ヒルズ森JPタワー22F, Tokyo, JP。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=…",
+        "bluesky": "GWR OPEN｜Defense Team Assistant & Operations Coordinator｜Sakana AI｜港区麻布台1-3-1 麻布台ヒルズ森JPタワー22F, Tokyo, JP。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-6490849a0ed2&q=S…",
+        "linkedin": "Global Work Radarで新しい求人Signalを確認。 Defense Team Assistant & Operations Coordinator｜Sakana AI｜港区麻布台1-3-1 麻布台ヒルズ森JPタワー22F, Tokyo, JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-6490849a0ed2&q=Sakana+AI&intent=general"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-ddbc6b7ec085&q=Volga+Partners&intent=remote",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-6490849a0ed2&q=Sakana+AI&intent=general",
       "evidence": [
         {
-          "job_id": "workable-e7538519cf",
-          "employer": "Volga Partners",
-          "title": "Vietnamese Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator",
+          "job_id": "workable-c8a661b60a",
+          "employer": "Sakana AI",
+          "title": "Defense Team Assistant & Operations Coordinator",
           "source": "Workable",
-          "official_url": "https://apply.workable.com/j/E7538519CF",
-          "last_verified_at": "2026-12-18T05:25:21.255Z",
+          "official_url": "https://apply.workable.com/j/C8A661B60A",
+          "last_verified_at": "2026-12-18T15:02:25.538Z",
           "freshness_bucket": "NEW_24H",
-          "hiring_momentum": "HIRING_DOWN",
-          "hiring_delta": -2
+          "hiring_momentum": "HIRING_UP",
+          "hiring_delta": 1
         }
       ],
       "measurement_chain": [
@@ -301,29 +301,29 @@
       "rank": 7
     },
     {
-      "candidate_id": "gwr-open-82465ae3928d",
+      "candidate_id": "gwr-open-e9ace7e0dd42",
       "signal_type": "GWR_OPEN",
       "objective": "qualified_revenue_growth",
-      "score": 91,
-      "source_generated_at": "2026-12-18T05:25:36.443Z",
+      "score": 92,
+      "source_generated_at": "2026-12-18T15:02:44.530Z",
       "claim_scope": "verified_active_structured_facts_only",
       "text": {
-        "x": "【GWR OPEN】Vietnamese | Labor & Payroll HR Compliance Specialist (SME) - AI Evaluator｜Volga Partners｜JP。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr…",
-        "bluesky": "GWR OPEN｜Vietnamese | Labor & Payroll HR Compliance Specialist (SME) - AI Evaluator｜Volga Partners｜JP。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-82465ae3928d&q=Volg…",
-        "linkedin": "Global Work Radarで新しい求人Signalを確認。 Vietnamese | Labor & Payroll HR Compliance Specialist (SME) - AI Evaluator｜Volga Partners｜JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-82465ae3928d&q=Volga+Partners&intent=remote"
+        "x": "【GWR OPEN】Sales Planning Specialist - Mercari Marketplace｜Mercari, inc.｜Minato City, Tokyo, JP。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-e9…",
+        "bluesky": "GWR OPEN｜Sales Planning Specialist - Mercari Marketplace｜Mercari, inc.｜Minato City, Tokyo, JP。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-e9ace7e0dd42&q=Mercari%2C+i…",
+        "linkedin": "Global Work Radarで新しい求人Signalを確認。 Sales Planning Specialist - Mercari Marketplace｜Mercari, inc.｜Minato City, Tokyo, JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-e9ace7e0dd42&q=Mercari%2C+inc.&intent=general"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-82465ae3928d&q=Volga+Partners&intent=remote",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-e9ace7e0dd42&q=Mercari%2C+inc.&intent=general",
       "evidence": [
         {
-          "job_id": "workable-1a5ec1b8e6",
-          "employer": "Volga Partners",
-          "title": "Vietnamese | Labor & Payroll HR Compliance Specialist (SME) - AI Evaluator",
+          "job_id": "workable-24889c6c5a",
+          "employer": "Mercari, inc.",
+          "title": "Sales Planning Specialist - Mercari Marketplace",
           "source": "Workable",
-          "official_url": "https://apply.workable.com/j/1A5EC1B8E6",
-          "last_verified_at": "2026-12-18T05:25:21.255Z",
+          "official_url": "https://apply.workable.com/j/24889C6C5A",
+          "last_verified_at": "2026-12-18T15:02:25.538Z",
           "freshness_bucket": "NEW_24H",
-          "hiring_momentum": "HIRING_DOWN",
-          "hiring_delta": -2
+          "hiring_momentum": "HIRING_UP",
+          "hiring_delta": 1
         }
       ],
       "measurement_chain": [
@@ -339,29 +339,29 @@
       "rank": 8
     },
     {
-      "candidate_id": "gwr-open-6db43e16a30e",
+      "candidate_id": "gwr-open-26f30c439276",
       "signal_type": "GWR_OPEN",
       "objective": "qualified_revenue_growth",
-      "score": 86,
-      "source_generated_at": "2026-12-18T05:25:36.443Z",
+      "score": 92,
+      "source_generated_at": "2026-12-18T15:02:44.530Z",
       "claim_scope": "verified_active_structured_facts_only",
       "text": {
-        "x": "【GWR OPEN】Energy Data Analyst, Japan (Remote)｜Ember｜JP。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-6db43e16a30e&q=Ember&intent=remote",
-        "bluesky": "GWR OPEN｜Energy Data Analyst, Japan (Remote)｜Ember｜JP。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-6db43e16a30e&q=Ember&intent=remote",
-        "linkedin": "Global Work Radarで新しい求人Signalを確認。 Energy Data Analyst, Japan (Remote)｜Ember｜JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-6db43e16a30e&q=Ember&intent=remote"
+        "x": "【GWR OPEN】Project Manager (Global Account)｜Sakana AI｜港区麻布台1-3-1 麻布台ヒルズ森JPタワー22F, Tokyo, JP。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-26f30c…",
+        "bluesky": "GWR OPEN｜Project Manager (Global Account)｜Sakana AI｜港区麻布台1-3-1 麻布台ヒルズ森JPタワー22F, Tokyo, JP。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-26f30c439276&q=Sakana+AI&intent…",
+        "linkedin": "Global Work Radarで新しい求人Signalを確認。 Project Manager (Global Account)｜Sakana AI｜港区麻布台1-3-1 麻布台ヒルズ森JPタワー22F, Tokyo, JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-26f30c439276&q=Sakana+AI&intent=general"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-6db43e16a30e&q=Ember&intent=remote",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-26f30c439276&q=Sakana+AI&intent=general",
       "evidence": [
         {
-          "job_id": "workable-6936b578ca",
-          "employer": "Ember",
-          "title": "Energy Data Analyst, Japan (Remote)",
+          "job_id": "workable-ac41de2f38",
+          "employer": "Sakana AI",
+          "title": "Project Manager (Global Account)",
           "source": "Workable",
-          "official_url": "https://apply.workable.com/j/6936B578CA",
-          "last_verified_at": "2026-12-18T05:25:21.255Z",
-          "freshness_bucket": "NEW_3D",
-          "hiring_momentum": "STEADY",
-          "hiring_delta": 0
+          "official_url": "https://apply.workable.com/j/AC41DE2F38",
+          "last_verified_at": "2026-12-18T15:02:25.538Z",
+          "freshness_bucket": "NEW_24H",
+          "hiring_momentum": "HIRING_UP",
+          "hiring_delta": 1
         }
       ],
       "measurement_chain": [
@@ -377,29 +377,29 @@
       "rank": 9
     },
     {
-      "candidate_id": "gwr-open-b91b5dd029df",
+      "candidate_id": "gwr-open-5f344943fb77",
       "signal_type": "GWR_OPEN",
       "objective": "qualified_revenue_growth",
-      "score": 86,
-      "source_generated_at": "2026-12-18T05:25:36.443Z",
+      "score": 92,
+      "source_generated_at": "2026-12-18T15:02:44.530Z",
       "claim_scope": "verified_active_structured_facts_only",
       "text": {
-        "x": "【GWR OPEN】AI Performance Evaluator, Film, Theatre & Animation | Japanese Language｜Volga Partners｜JP。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-op…",
-        "bluesky": "GWR OPEN｜AI Performance Evaluator, Film, Theatre & Animation | Japanese Language｜Volga Partners｜JP。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-b91b5dd029df&q=Volga+P…",
-        "linkedin": "Global Work Radarで新しい求人Signalを確認。 AI Performance Evaluator, Film, Theatre & Animation | Japanese Language｜Volga Partners｜JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-b91b5dd029df&q=Volga+Partners&intent=remote"
+        "x": "【GWR OPEN】一般事務（書類整理・データ化・庶務サポート）／障がい者採用枠｜Keywords Studios｜Izumi, Tokyo, JP。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-5f344943fb77&q=Keyword…",
+        "bluesky": "GWR OPEN｜一般事務（書類整理・データ化・庶務サポート）／障がい者採用枠｜Keywords Studios｜Izumi, Tokyo, JP。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-5f344943fb77&q=Keywords+Studios&intent=general",
+        "linkedin": "Global Work Radarで新しい求人Signalを確認。 一般事務（書類整理・データ化・庶務サポート）／障がい者採用枠｜Keywords Studios｜Izumi, Tokyo, JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-5f344943fb77&q=Keywords+Studios&intent=general"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-b91b5dd029df&q=Volga+Partners&intent=remote",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-5f344943fb77&q=Keywords+Studios&intent=general",
       "evidence": [
         {
-          "job_id": "workable-37c98116c5",
-          "employer": "Volga Partners",
-          "title": "AI Performance Evaluator, Film, Theatre & Animation | Japanese Language",
+          "job_id": "workable-9b522ec80d",
+          "employer": "Keywords Studios",
+          "title": "一般事務（書類整理・データ化・庶務サポート）／障がい者採用枠",
           "source": "Workable",
-          "official_url": "https://apply.workable.com/j/37C98116C5",
-          "last_verified_at": "2026-12-18T05:25:21.255Z",
-          "freshness_bucket": "NEW_3D",
-          "hiring_momentum": "HIRING_DOWN",
-          "hiring_delta": -2
+          "official_url": "https://apply.workable.com/j/9B522EC80D",
+          "last_verified_at": "2026-12-18T15:02:25.538Z",
+          "freshness_bucket": "NEW_24H",
+          "hiring_momentum": "HIRING_UP",
+          "hiring_delta": 1
         }
       ],
       "measurement_chain": [
@@ -415,59 +415,108 @@
       "rank": 10
     },
     {
-      "candidate_id": "gwr-shift-2702a6215d33",
+      "candidate_id": "gwr-shift-43a33376d1f2",
       "signal_type": "GWR_SHIFT",
       "objective": "qualified_revenue_growth",
       "score": 82,
-      "source_generated_at": "2026-12-18T05:25:36.443Z",
+      "source_generated_at": "2026-12-18T15:02:44.530Z",
       "claim_scope": "verified_inventory_snapshot_delta_only",
       "text": {
-        "x": "【GWR SHIFT】Sakana AI：GWR確認求人 7→8（+1）。採用成否の予測ではなく、検証済み公開求人のスナップショット変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-shift-2702a6215d33&q=Sakana+AI&intent=general",
-        "bluesky": "GWR SHIFT｜Sakana AI：GWR確認求人 7→8（+1）。検証済み公開求人のスナップショット変化として継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-shift-2702a6215d33&q=Sakana+AI&intent=general",
-        "linkedin": "GWR Market Shift Sakana AI：GWR確認求人 7→8（+1）。企業の採用意欲や採用成否を断定せず、VERIFIED ACTIVE求人の差分として追跡します。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-shift-2702a6215d33&q=Sakana+AI&intent=general"
+        "x": "【GWR SHIFT】Maker Lab：GWR確認求人 0→2（+2）。採用成否の予測ではなく、検証済み公開求人のスナップショット変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-shift-43a33376d1f2&q=Maker+Lab&intent=general",
+        "bluesky": "GWR SHIFT｜Maker Lab：GWR確認求人 0→2（+2）。検証済み公開求人のスナップショット変化として継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-shift-43a33376d1f2&q=Maker+Lab&intent=general",
+        "linkedin": "GWR Market Shift Maker Lab：GWR確認求人 0→2（+2）。企業の採用意欲や採用成否を断定せず、VERIFIED ACTIVE求人の差分として追跡します。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-shift-43a33376d1f2&q=Maker+Lab&intent=general"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-shift-2702a6215d33&q=Sakana+AI&intent=general",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-shift-43a33376d1f2&q=Maker+Lab&intent=general",
       "evidence": [
         {
-          "job_id": "workable-90e55b4ee6",
-          "employer": "Sakana AI",
-          "title": "Public Sector Specialist",
+          "job_id": "workable-802626d3b1",
+          "employer": "Maker Lab",
+          "title": "Senior Marketing Analyst (Audience Insights)",
           "source": "Workable",
-          "official_url": "https://apply.workable.com/j/90E55B4EE6",
-          "last_verified_at": "2026-12-18T05:25:21.255Z",
+          "official_url": "https://apply.workable.com/j/802626D3B1",
+          "last_verified_at": "2026-12-18T15:02:25.538Z",
+          "freshness_bucket": "NEW_24H",
+          "hiring_momentum": "NEW_EMPLOYER_SIGNAL",
+          "hiring_delta": 2
+        },
+        {
+          "job_id": "workable-ff461d7134",
+          "employer": "Maker Lab",
+          "title": "Senior Marketing Specialist (eCommerce Marketing)",
+          "source": "Workable",
+          "official_url": "https://apply.workable.com/j/FF461D7134",
+          "last_verified_at": "2026-12-18T15:02:25.538Z",
+          "freshness_bucket": "NEW_24H",
+          "hiring_momentum": "NEW_EMPLOYER_SIGNAL",
+          "hiring_delta": 2
+        }
+      ],
+      "measurement_chain": [
+        "social_publish",
+        "gwr_visit",
+        "gwr_return_visit",
+        "gwr_search",
+        "gwr_buyer_reaction",
+        "gwr_official_apply_click"
+      ],
+      "publish_state": "CANDIDATE_NOT_PUBLISHED",
+      "channel_rule": "GWR_CHANNEL_ONLY",
+      "rank": 11
+    },
+    {
+      "candidate_id": "gwr-shift-ce8ea3b49882",
+      "signal_type": "GWR_SHIFT",
+      "objective": "qualified_revenue_growth",
+      "score": 82,
+      "source_generated_at": "2026-12-18T15:02:44.530Z",
+      "claim_scope": "verified_inventory_snapshot_delta_only",
+      "text": {
+        "x": "【GWR SHIFT】Mercari, inc.：GWR確認求人 67→68（+1）。採用成否の予測ではなく、検証済み公開求人のスナップショット変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-shift-ce8ea3b49882&q=Mercari%2C+inc.&intent=general",
+        "bluesky": "GWR SHIFT｜Mercari, inc.：GWR確認求人 67→68（+1）。検証済み公開求人のスナップショット変化として継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-shift-ce8ea3b49882&q=Mercari%2C+inc.&intent=general",
+        "linkedin": "GWR Market Shift Mercari, inc.：GWR確認求人 67→68（+1）。企業の採用意欲や採用成否を断定せず、VERIFIED ACTIVE求人の差分として追跡します。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-shift-ce8ea3b49882&q=Mercari%2C+inc.&intent=general"
+      },
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-shift-ce8ea3b49882&q=Mercari%2C+inc.&intent=general",
+      "evidence": [
+        {
+          "job_id": "workable-c2bdf5efab",
+          "employer": "Mercari, inc.",
+          "title": "Corporate Application Engineer - Mercari",
+          "source": "Workable",
+          "official_url": "https://apply.workable.com/j/C2BDF5EFAB",
+          "last_verified_at": "2026-12-18T15:02:25.538Z",
           "freshness_bucket": "LONG_RUNNING",
           "hiring_momentum": "HIRING_UP",
           "hiring_delta": 1
         },
         {
-          "job_id": "workable-15867cfaf5",
-          "employer": "Sakana AI",
-          "title": "Public Sector Associate",
+          "job_id": "workable-2ed6e15a34",
+          "employer": "Mercari, inc.",
+          "title": "Art Director / アートディレクター - Mercari",
           "source": "Workable",
-          "official_url": "https://apply.workable.com/j/15867CFAF5",
-          "last_verified_at": "2026-12-18T05:25:21.255Z",
+          "official_url": "https://apply.workable.com/j/2ED6E15A34",
+          "last_verified_at": "2026-12-18T15:02:25.538Z",
           "freshness_bucket": "LONG_RUNNING",
           "hiring_momentum": "HIRING_UP",
           "hiring_delta": 1
         },
         {
-          "job_id": "workable-1735079355",
-          "employer": "Sakana AI",
-          "title": "Information Security Manager (Defense)",
+          "job_id": "workable-650401fd75",
+          "employer": "Mercari, inc.",
+          "title": "UX Researcher - Merpay",
           "source": "Workable",
-          "official_url": "https://apply.workable.com/j/1735079355",
-          "last_verified_at": "2026-12-18T05:25:21.255Z",
+          "official_url": "https://apply.workable.com/j/650401FD75",
+          "last_verified_at": "2026-12-18T15:02:25.538Z",
           "freshness_bucket": "LONG_RUNNING",
           "hiring_momentum": "HIRING_UP",
           "hiring_delta": 1
         },
         {
-          "job_id": "workable-b98f0931f9",
-          "employer": "Sakana AI",
-          "title": "Business Development Associate",
+          "job_id": "workable-a1ab519400",
+          "employer": "Mercari, inc.",
+          "title": "プレエントリー / Pre Entry (NewGrads)",
           "source": "Workable",
-          "official_url": "https://apply.workable.com/j/B98F0931F9",
-          "last_verified_at": "2026-12-18T05:25:21.255Z",
+          "official_url": "https://apply.workable.com/j/A1AB519400",
+          "last_verified_at": "2026-12-18T15:02:25.538Z",
           "freshness_bucket": "LONG_RUNNING",
           "hiring_momentum": "HIRING_UP",
           "hiring_delta": 1
@@ -483,7 +532,7 @@
       ],
       "publish_state": "CANDIDATE_NOT_PUBLISHED",
       "channel_rule": "GWR_CHANNEL_ONLY",
-      "rank": 11
+      "rank": 12
     }
   ]
 }
