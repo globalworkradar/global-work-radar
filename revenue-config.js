@@ -184,6 +184,11 @@ function gwrSendSelfMakeEvent({ eventType='BUYER_SIGNAL', stage, externalId='', 
   } catch (_) {
     // Keep the last verified embedded snapshot when live market data cannot be loaded.
   }
+  // The signal is final now — either the live market file above, or the
+  // embedded snapshot when that fetch failed. Anything that displays it
+  // (the CHANGE card in index.html) listens for this instead of racing
+  // DOMContentLoaded and showing stale numbers.
+  window.dispatchEvent(new CustomEvent('gwr:intelligence-signal', { detail: { asOf: signal.asOf } }));
   const signalAsOfJst = (() => { try { return new Date(signal.asOf).toLocaleString('ja-JP',{timeZone:'Asia/Tokyo',year:'numeric',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}); } catch (_) { return String(signal.asOf || 'current'); } })();
   const summary = document.querySelector('#marketSummary');
   if (!summary || document.querySelector('#laborIntelligenceSignal')) return;
