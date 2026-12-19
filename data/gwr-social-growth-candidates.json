@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T19:51:51.471Z",
-  "source_generated_at": "2026-12-19T19:51:51.227Z",
+  "generated_at": "2026-12-19T23:03:34.578Z",
+  "source_generated_at": "2026-12-19T23:03:34.336Z",
   "brand": "Global Work Radar",
   "purpose": "Turn verified market changes into GWR-owned traffic, explicit buyer-reaction evidence, and revenue opportunities without fabricating publication state.",
   "channel_policy": "GWR_CHANNEL_ONLY",
@@ -35,18 +35,18 @@
   "candidate_count": 10,
   "candidates": [
     {
-      "candidate_id": "gwr-alert-989629b76dff",
+      "candidate_id": "gwr-alert-ff6c028cb37c",
       "signal_type": "GWR_ALERT",
       "objective": "qualified_revenue_growth",
       "score": 98,
-      "source_generated_at": "2026-12-19T19:51:51.227Z",
+      "source_generated_at": "2026-12-19T23:03:34.336Z",
       "claim_scope": "snapshot_change_only_no_hiring_outcome_inference",
       "text": {
-        "x": "【GWR ALERT】Welo Global｜Japanese to Chinese Lyrics Evaluator/Annotator｜新着Signal。日本対象可否・公式求人・鮮度を確認して追跡しています。次の変化もGWRで更新。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-989629b76dff&q=Welo+…",
-        "bluesky": "GWR ALERT｜Welo Global｜Japanese to Chinese Lyrics Evaluator/Annotator｜新着Signal。日本対象可否・公式求人・鮮度を確認して継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-989629b76dff&q=Welo+Global&intent=general",
-        "linkedin": "GWR Market Alert Welo Global｜Japanese to Chinese Lyrics Evaluator/Annotator｜新着Signal。採用結果の予測ではなく、GWRの検証済み求人スナップショットで確認できた変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-989629b76dff&q=Welo+Global&intent=general"
+        "x": "【GWR ALERT】Welo Global｜Japanese to Chinese Lyrics Evaluator/Annotator｜新着Signal。日本対象可否・公式求人・鮮度を確認して追跡しています。次の変化もGWRで更新。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-ff6c028cb37c&q=Welo+…",
+        "bluesky": "GWR ALERT｜Welo Global｜Japanese to Chinese Lyrics Evaluator/Annotator｜新着Signal。日本対象可否・公式求人・鮮度を確認して継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-ff6c028cb37c&q=Welo+Global&intent=general",
+        "linkedin": "GWR Market Alert Welo Global｜Japanese to Chinese Lyrics Evaluator/Annotator｜新着Signal。採用結果の予測ではなく、GWRの検証済み求人スナップショットで確認できた変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-ff6c028cb37c&q=Welo+Global&intent=general"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-989629b76dff&q=Welo+Global&intent=general",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-ff6c028cb37c&q=Welo+Global&intent=general",
       "evidence": [
         {
           "job_id": "lever-61d74c8cb81b04a48929bdad",
@@ -54,7 +54,7 @@
           "title": "Japanese to Chinese Lyrics Evaluator/Annotator",
           "source": "Lever / Welo Global",
           "official_url": "https://jobs.lever.co/weloglobal/e4d35ebc-7a0e-4429-bc70-997a9b0b6318/apply",
-          "last_verified_at": "2026-12-19T19:50:33.315Z",
+          "last_verified_at": "2026-12-19T23:02:34.312Z",
           "freshness_bucket": "NEW_24H",
           "hiring_momentum": "STEADY",
           "hiring_delta": 0
@@ -73,18 +73,18 @@
       "rank": 1
     },
     {
-      "candidate_id": "gwr-alert-7a4fc6648ef4",
+      "candidate_id": "gwr-alert-ed52ebfa7c00",
       "signal_type": "GWR_ALERT",
       "objective": "qualified_revenue_growth",
       "score": 98,
-      "source_generated_at": "2026-12-19T19:51:51.227Z",
+      "source_generated_at": "2026-12-19T23:03:34.336Z",
       "claim_scope": "snapshot_change_only_no_hiring_outcome_inference",
       "text": {
-        "x": "【GWR ALERT】Volga Partners｜Vietnamese | Legal Subject Matter Expert (SME) - AI Evaluator｜新着Signal。日本対象可否・公式求人・鮮度を確認して追跡しています。次の変化もGWRで更新。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-7a…",
-        "bluesky": "GWR ALERT｜Volga Partners｜Vietnamese | Legal Subject Matter Expert (SME) - AI Evaluator｜新着Signal。日本対象可否・公式求人・鮮度を確認して継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-7a4fc6648ef4&q=Volga+Partners&intent=g…",
-        "linkedin": "GWR Market Alert Volga Partners｜Vietnamese | Legal Subject Matter Expert (SME) - AI Evaluator｜新着Signal。採用結果の予測ではなく、GWRの検証済み求人スナップショットで確認できた変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-7a4fc6648ef4&q=Volga+Partners&intent=general"
+        "x": "【GWR ALERT】Volga Partners｜Vietnamese | Legal Subject Matter Expert (SME) - AI Evaluator｜新着Signal。日本対象可否・公式求人・鮮度を確認して追跡しています。次の変化もGWRで更新。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-ed…",
+        "bluesky": "GWR ALERT｜Volga Partners｜Vietnamese | Legal Subject Matter Expert (SME) - AI Evaluator｜新着Signal。日本対象可否・公式求人・鮮度を確認して継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-ed52ebfa7c00&q=Volga+Partners&intent=g…",
+        "linkedin": "GWR Market Alert Volga Partners｜Vietnamese | Legal Subject Matter Expert (SME) - AI Evaluator｜新着Signal。採用結果の予測ではなく、GWRの検証済み求人スナップショットで確認できた変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-ed52ebfa7c00&q=Volga+Partners&intent=general"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-7a4fc6648ef4&q=Volga+Partners&intent=general",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-ed52ebfa7c00&q=Volga+Partners&intent=general",
       "evidence": [
         {
           "job_id": "workable-8259d477ec",
@@ -92,7 +92,7 @@
           "title": "Vietnamese | Legal Subject Matter Expert (SME) - AI Evaluator",
           "source": "Workable",
           "official_url": "https://apply.workable.com/j/8259D477EC",
-          "last_verified_at": "2026-12-19T19:51:27.483Z",
+          "last_verified_at": "2026-12-19T23:03:10.335Z",
           "freshness_bucket": "NEW_24H",
           "hiring_momentum": "STEADY",
           "hiring_delta": 0
@@ -111,18 +111,18 @@
       "rank": 2
     },
     {
-      "candidate_id": "gwr-alert-e654540f87fc",
+      "candidate_id": "gwr-alert-38526f6199c8",
       "signal_type": "GWR_ALERT",
       "objective": "qualified_revenue_growth",
       "score": 98,
-      "source_generated_at": "2026-12-19T19:51:51.227Z",
+      "source_generated_at": "2026-12-19T23:03:34.336Z",
       "claim_scope": "snapshot_change_only_no_hiring_outcome_inference",
       "text": {
         "x": "【GWR ALERT】Digital Technology Institute for Development (DTID)｜UNPAID VOLUNTEER - Operations Manager (Capacity Building)｜新着Signal。日本対象可否・公式求人・鮮度を確認して追跡しています。次の変化もGWRで更新。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signa…",
-        "bluesky": "GWR ALERT｜Digital Technology Institute for Development (DTID)｜UNPAID VOLUNTEER - Operations Manager (Capacity Building)｜新着Signal。日本対象可否・公式求人・鮮度を確認して継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-e6545…",
-        "linkedin": "GWR Market Alert Digital Technology Institute for Development (DTID)｜UNPAID VOLUNTEER - Operations Manager (Capacity Building)｜新着Signal。採用結果の予測ではなく、GWRの検証済み求人スナップショットで確認できた変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-e654540f87fc&q=Digital+Technology+Institute+for+Development+%28DTID%29&intent=general"
+        "bluesky": "GWR ALERT｜Digital Technology Institute for Development (DTID)｜UNPAID VOLUNTEER - Operations Manager (Capacity Building)｜新着Signal。日本対象可否・公式求人・鮮度を確認して継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-38526…",
+        "linkedin": "GWR Market Alert Digital Technology Institute for Development (DTID)｜UNPAID VOLUNTEER - Operations Manager (Capacity Building)｜新着Signal。採用結果の予測ではなく、GWRの検証済み求人スナップショットで確認できた変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-38526f6199c8&q=Digital+Technology+Institute+for+Development+%28DTID%29&intent=general"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-e654540f87fc&q=Digital+Technology+Institute+for+Development+%28DTID%29&intent=general",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-38526f6199c8&q=Digital+Technology+Institute+for+Development+%28DTID%29&intent=general",
       "evidence": [
         {
           "job_id": "workable-608e500da4",
@@ -130,7 +130,7 @@
           "title": "UNPAID VOLUNTEER - Operations Manager (Capacity Building)",
           "source": "Workable",
           "official_url": "https://apply.workable.com/j/608E500DA4",
-          "last_verified_at": "2026-12-19T19:51:27.483Z",
+          "last_verified_at": "2026-12-19T23:03:10.335Z",
           "freshness_bucket": "NEW_24H",
           "hiring_momentum": "STEADY",
           "hiring_delta": 0
@@ -149,18 +149,18 @@
       "rank": 3
     },
     {
-      "candidate_id": "gwr-alert-37e7cb9f20c9",
+      "candidate_id": "gwr-alert-92d1c75b3cac",
       "signal_type": "GWR_ALERT",
       "objective": "qualified_revenue_growth",
       "score": 98,
-      "source_generated_at": "2026-12-19T19:51:51.227Z",
+      "source_generated_at": "2026-12-19T23:03:34.336Z",
       "claim_scope": "snapshot_change_only_no_hiring_outcome_inference",
       "text": {
         "x": "【GWR ALERT】Digital Technology Institute for Development (DTID)｜UNPAID VOLUNTEER - Head of Strategy (Capacity Building Division)｜新着Signal。日本対象可否・公式求人・鮮度を確認して追跡しています。次の変化もGWRで更新。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gw…",
         "bluesky": "GWR ALERT｜Digital Technology Institute for Development (DTID)｜UNPAID VOLUNTEER - Head of Strategy (Capacity Building Division)｜新着Signal。日本対象可否・公式求人・鮮度を確認して継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-aler…",
-        "linkedin": "GWR Market Alert Digital Technology Institute for Development (DTID)｜UNPAID VOLUNTEER - Head of Strategy (Capacity Building Division)｜新着Signal。採用結果の予測ではなく、GWRの検証済み求人スナップショットで確認できた変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-37e7cb9f20c9&q=Digital+Technology+Institute+for+Development+%28DTID%29&intent=general"
+        "linkedin": "GWR Market Alert Digital Technology Institute for Development (DTID)｜UNPAID VOLUNTEER - Head of Strategy (Capacity Building Division)｜新着Signal。採用結果の予測ではなく、GWRの検証済み求人スナップショットで確認できた変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-92d1c75b3cac&q=Digital+Technology+Institute+for+Development+%28DTID%29&intent=general"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-37e7cb9f20c9&q=Digital+Technology+Institute+for+Development+%28DTID%29&intent=general",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-92d1c75b3cac&q=Digital+Technology+Institute+for+Development+%28DTID%29&intent=general",
       "evidence": [
         {
           "job_id": "workable-5b5e08fa81",
@@ -168,7 +168,7 @@
           "title": "UNPAID VOLUNTEER - Head of Strategy (Capacity Building Division)",
           "source": "Workable",
           "official_url": "https://apply.workable.com/j/5B5E08FA81",
-          "last_verified_at": "2026-12-19T19:51:27.483Z",
+          "last_verified_at": "2026-12-19T23:03:10.335Z",
           "freshness_bucket": "NEW_24H",
           "hiring_momentum": "STEADY",
           "hiring_delta": 0
@@ -187,18 +187,18 @@
       "rank": 4
     },
     {
-      "candidate_id": "gwr-open-c64237eb97c1",
+      "candidate_id": "gwr-open-5ea89020d7af",
       "signal_type": "GWR_OPEN",
       "objective": "qualified_revenue_growth",
       "score": 91,
-      "source_generated_at": "2026-12-19T19:51:51.227Z",
+      "source_generated_at": "2026-12-19T23:03:34.336Z",
       "claim_scope": "verified_active_structured_facts_only",
       "text": {
-        "x": "【GWR OPEN】Japanese to Chinese Lyrics Evaluator/Annotator｜Welo Global｜Remote, Worldwide。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-c64237eb97…",
-        "bluesky": "GWR OPEN｜Japanese to Chinese Lyrics Evaluator/Annotator｜Welo Global｜Remote, Worldwide。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-c64237eb97c1&q=Welo+Global&intent=r…",
-        "linkedin": "Global Work Radarで新しい求人Signalを確認。 Japanese to Chinese Lyrics Evaluator/Annotator｜Welo Global｜Remote, Worldwide 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-c64237eb97c1&q=Welo+Global&intent=remote"
+        "x": "【GWR OPEN】Japanese to Chinese Lyrics Evaluator/Annotator｜Welo Global｜Remote, Worldwide。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-5ea89020d7…",
+        "bluesky": "GWR OPEN｜Japanese to Chinese Lyrics Evaluator/Annotator｜Welo Global｜Remote, Worldwide。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-5ea89020d7af&q=Welo+Global&intent=r…",
+        "linkedin": "Global Work Radarで新しい求人Signalを確認。 Japanese to Chinese Lyrics Evaluator/Annotator｜Welo Global｜Remote, Worldwide 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-5ea89020d7af&q=Welo+Global&intent=remote"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-c64237eb97c1&q=Welo+Global&intent=remote",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-5ea89020d7af&q=Welo+Global&intent=remote",
       "evidence": [
         {
           "job_id": "lever-61d74c8cb81b04a48929bdad",
@@ -206,7 +206,7 @@
           "title": "Japanese to Chinese Lyrics Evaluator/Annotator",
           "source": "Lever / Welo Global",
           "official_url": "https://jobs.lever.co/weloglobal/e4d35ebc-7a0e-4429-bc70-997a9b0b6318/apply",
-          "last_verified_at": "2026-12-19T19:50:33.315Z",
+          "last_verified_at": "2026-12-19T23:02:34.312Z",
           "freshness_bucket": "NEW_24H",
           "hiring_momentum": "STEADY",
           "hiring_delta": 0
@@ -225,18 +225,18 @@
       "rank": 5
     },
     {
-      "candidate_id": "gwr-open-b8829049446d",
+      "candidate_id": "gwr-open-59c72792541f",
       "signal_type": "GWR_OPEN",
       "objective": "qualified_revenue_growth",
       "score": 91,
-      "source_generated_at": "2026-12-19T19:51:51.227Z",
+      "source_generated_at": "2026-12-19T23:03:34.336Z",
       "claim_scope": "verified_active_structured_facts_only",
       "text": {
-        "x": "【GWR OPEN】Vietnamese | Legal Subject Matter Expert (SME) - AI Evaluator｜Volga Partners｜JP。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-b882904…",
-        "bluesky": "GWR OPEN｜Vietnamese | Legal Subject Matter Expert (SME) - AI Evaluator｜Volga Partners｜JP。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-b8829049446d&q=Volga+Partners&in…",
-        "linkedin": "Global Work Radarで新しい求人Signalを確認。 Vietnamese | Legal Subject Matter Expert (SME) - AI Evaluator｜Volga Partners｜JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-b8829049446d&q=Volga+Partners&intent=remote"
+        "x": "【GWR OPEN】Vietnamese | Legal Subject Matter Expert (SME) - AI Evaluator｜Volga Partners｜JP。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-59c7279…",
+        "bluesky": "GWR OPEN｜Vietnamese | Legal Subject Matter Expert (SME) - AI Evaluator｜Volga Partners｜JP。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-59c72792541f&q=Volga+Partners&in…",
+        "linkedin": "Global Work Radarで新しい求人Signalを確認。 Vietnamese | Legal Subject Matter Expert (SME) - AI Evaluator｜Volga Partners｜JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-59c72792541f&q=Volga+Partners&intent=remote"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-b8829049446d&q=Volga+Partners&intent=remote",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-59c72792541f&q=Volga+Partners&intent=remote",
       "evidence": [
         {
           "job_id": "workable-8259d477ec",
@@ -244,7 +244,7 @@
           "title": "Vietnamese | Legal Subject Matter Expert (SME) - AI Evaluator",
           "source": "Workable",
           "official_url": "https://apply.workable.com/j/8259D477EC",
-          "last_verified_at": "2026-12-19T19:51:27.483Z",
+          "last_verified_at": "2026-12-19T23:03:10.335Z",
           "freshness_bucket": "NEW_24H",
           "hiring_momentum": "STEADY",
           "hiring_delta": 0
@@ -263,18 +263,18 @@
       "rank": 6
     },
     {
-      "candidate_id": "gwr-open-34959791339d",
+      "candidate_id": "gwr-open-4838c47b2378",
       "signal_type": "GWR_OPEN",
       "objective": "qualified_revenue_growth",
       "score": 91,
-      "source_generated_at": "2026-12-19T19:51:51.227Z",
+      "source_generated_at": "2026-12-19T23:03:34.336Z",
       "claim_scope": "verified_active_structured_facts_only",
       "text": {
         "x": "【GWR OPEN】UNPAID VOLUNTEER - Operations Manager (Capacity Building)｜Digital Technology Institute for Development (DTID)｜JP。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_gr…",
         "bluesky": "GWR OPEN｜UNPAID VOLUNTEER - Operations Manager (Capacity Building)｜Digital Technology Institute for Development (DTID)｜JP。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open…",
-        "linkedin": "Global Work Radarで新しい求人Signalを確認。 UNPAID VOLUNTEER - Operations Manager (Capacity Building)｜Digital Technology Institute for Development (DTID)｜JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-34959791339d&q=Digital+Technology+Institute+for+Development+%28DTID%29&intent=remote"
+        "linkedin": "Global Work Radarで新しい求人Signalを確認。 UNPAID VOLUNTEER - Operations Manager (Capacity Building)｜Digital Technology Institute for Development (DTID)｜JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-4838c47b2378&q=Digital+Technology+Institute+for+Development+%28DTID%29&intent=remote"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-34959791339d&q=Digital+Technology+Institute+for+Development+%28DTID%29&intent=remote",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-4838c47b2378&q=Digital+Technology+Institute+for+Development+%28DTID%29&intent=remote",
       "evidence": [
         {
           "job_id": "workable-608e500da4",
@@ -282,7 +282,7 @@
           "title": "UNPAID VOLUNTEER - Operations Manager (Capacity Building)",
           "source": "Workable",
           "official_url": "https://apply.workable.com/j/608E500DA4",
-          "last_verified_at": "2026-12-19T19:51:27.483Z",
+          "last_verified_at": "2026-12-19T23:03:10.335Z",
           "freshness_bucket": "NEW_24H",
           "hiring_momentum": "STEADY",
           "hiring_delta": 0
@@ -301,18 +301,18 @@
       "rank": 7
     },
     {
-      "candidate_id": "gwr-open-1f9f7960bfcb",
+      "candidate_id": "gwr-open-5ca0aa8559e6",
       "signal_type": "GWR_OPEN",
       "objective": "qualified_revenue_growth",
       "score": 91,
-      "source_generated_at": "2026-12-19T19:51:51.227Z",
+      "source_generated_at": "2026-12-19T23:03:34.336Z",
       "claim_scope": "verified_active_structured_facts_only",
       "text": {
         "x": "【GWR OPEN】UNPAID VOLUNTEER - Head of Strategy (Capacity Building Division)｜Digital Technology Institute for Development (DTID)｜JP。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_si…",
         "bluesky": "GWR OPEN｜UNPAID VOLUNTEER - Head of Strategy (Capacity Building Division)｜Digital Technology Institute for Development (DTID)｜JP。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=g…",
-        "linkedin": "Global Work Radarで新しい求人Signalを確認。 UNPAID VOLUNTEER - Head of Strategy (Capacity Building Division)｜Digital Technology Institute for Development (DTID)｜JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-1f9f7960bfcb&q=Digital+Technology+Institute+for+Development+%28DTID%29&intent=remote"
+        "linkedin": "Global Work Radarで新しい求人Signalを確認。 UNPAID VOLUNTEER - Head of Strategy (Capacity Building Division)｜Digital Technology Institute for Development (DTID)｜JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-5ca0aa8559e6&q=Digital+Technology+Institute+for+Development+%28DTID%29&intent=remote"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-1f9f7960bfcb&q=Digital+Technology+Institute+for+Development+%28DTID%29&intent=remote",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-5ca0aa8559e6&q=Digital+Technology+Institute+for+Development+%28DTID%29&intent=remote",
       "evidence": [
         {
           "job_id": "workable-5b5e08fa81",
@@ -320,7 +320,7 @@
           "title": "UNPAID VOLUNTEER - Head of Strategy (Capacity Building Division)",
           "source": "Workable",
           "official_url": "https://apply.workable.com/j/5B5E08FA81",
-          "last_verified_at": "2026-12-19T19:51:27.483Z",
+          "last_verified_at": "2026-12-19T23:03:10.335Z",
           "freshness_bucket": "NEW_24H",
           "hiring_momentum": "STEADY",
           "hiring_delta": 0
@@ -339,18 +339,18 @@
       "rank": 8
     },
     {
-      "candidate_id": "gwr-open-87a00470f5b1",
+      "candidate_id": "gwr-open-7bb0231f8c7d",
       "signal_type": "GWR_OPEN",
       "objective": "qualified_revenue_growth",
       "score": 91,
-      "source_generated_at": "2026-12-19T19:51:51.227Z",
+      "source_generated_at": "2026-12-19T23:03:34.336Z",
       "claim_scope": "verified_active_structured_facts_only",
       "text": {
         "x": "【GWR OPEN】UNPAID VOLUNTEER - Communications/ Partnerships Manager (Capacity Building)｜Digital Technology Institute for Development (DTID)｜JP。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_camp…",
         "bluesky": "GWR OPEN｜UNPAID VOLUNTEER - Communications/ Partnerships Manager (Capacity Building)｜Digital Technology Institute for Development (DTID)｜JP。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&ut…",
-        "linkedin": "Global Work Radarで新しい求人Signalを確認。 UNPAID VOLUNTEER - Communications/ Partnerships Manager (Capacity Building)｜Digital Technology Institute for Development (DTID)｜JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-87a00470f5b1&q=Digital+Technology+Institute+for+Development+%28DTID%29&intent=remote"
+        "linkedin": "Global Work Radarで新しい求人Signalを確認。 UNPAID VOLUNTEER - Communications/ Partnerships Manager (Capacity Building)｜Digital Technology Institute for Development (DTID)｜JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-7bb0231f8c7d&q=Digital+Technology+Institute+for+Development+%28DTID%29&intent=remote"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-87a00470f5b1&q=Digital+Technology+Institute+for+Development+%28DTID%29&intent=remote",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-7bb0231f8c7d&q=Digital+Technology+Institute+for+Development+%28DTID%29&intent=remote",
       "evidence": [
         {
           "job_id": "workable-667a73a3f1",
@@ -358,7 +358,7 @@
           "title": "UNPAID VOLUNTEER - Communications/ Partnerships Manager (Capacity Building)",
           "source": "Workable",
           "official_url": "https://apply.workable.com/j/667A73A3F1",
-          "last_verified_at": "2026-12-19T19:51:27.483Z",
+          "last_verified_at": "2026-12-19T23:03:10.335Z",
           "freshness_bucket": "NEW_24H",
           "hiring_momentum": "STEADY",
           "hiring_delta": 0
@@ -377,26 +377,26 @@
       "rank": 9
     },
     {
-      "candidate_id": "gwr-open-cff43e0a4ad3",
+      "candidate_id": "gwr-open-2f40ef2e29e3",
       "signal_type": "GWR_OPEN",
       "objective": "qualified_revenue_growth",
       "score": 86,
-      "source_generated_at": "2026-12-19T19:51:51.227Z",
+      "source_generated_at": "2026-12-19T23:03:34.336Z",
       "claim_scope": "verified_active_structured_facts_only",
       "text": {
-        "x": "【GWR OPEN】Japanese Language, Labor & Payroll HR Compliance Specialist (SME) - AI Evaluator｜Volga Partners｜JP。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_conte…",
-        "bluesky": "GWR OPEN｜Japanese Language, Labor & Payroll HR Compliance Specialist (SME) - AI Evaluator｜Volga Partners｜JP。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-cff43e0a4ad3&…",
-        "linkedin": "Global Work Radarで新しい求人Signalを確認。 Japanese Language, Labor & Payroll HR Compliance Specialist (SME) - AI Evaluator｜Volga Partners｜JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-cff43e0a4ad3&q=Volga+Partners&intent=remote"
+        "x": "【GWR OPEN】AI Evaluator - Senior Music Producers & Audio Engineers (7+ Yrs) | Asia｜Volga Partners｜JP。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-op…",
+        "bluesky": "GWR OPEN｜AI Evaluator - Senior Music Producers & Audio Engineers (7+ Yrs) | Asia｜Volga Partners｜JP。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-2f40ef2e29e3&q=Volga+P…",
+        "linkedin": "Global Work Radarで新しい求人Signalを確認。 AI Evaluator - Senior Music Producers & Audio Engineers (7+ Yrs) | Asia｜Volga Partners｜JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-2f40ef2e29e3&q=Volga+Partners&intent=remote"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-cff43e0a4ad3&q=Volga+Partners&intent=remote",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-2f40ef2e29e3&q=Volga+Partners&intent=remote",
       "evidence": [
         {
-          "job_id": "workable-0ea4e74a88",
+          "job_id": "workable-fc74e728be",
           "employer": "Volga Partners",
-          "title": "Japanese Language, Labor & Payroll HR Compliance Specialist (SME) - AI Evaluator",
+          "title": "AI Evaluator - Senior Music Producers & Audio Engineers (7+ Yrs) | Asia",
           "source": "Workable",
-          "official_url": "https://apply.workable.com/j/0EA4E74A88",
-          "last_verified_at": "2026-12-19T19:51:27.483Z",
+          "official_url": "https://apply.workable.com/j/FC74E728BE",
+          "last_verified_at": "2026-12-19T23:03:10.335Z",
           "freshness_bucket": "NEW_3D",
           "hiring_momentum": "STEADY",
           "hiring_delta": 0
