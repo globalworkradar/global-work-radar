@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-19T14:12:45.351Z",
+  "observed_at": "2026-12-19T19:51:51.908Z",
   "run": {
-    "github_run_id": "50497282740",
+    "github_run_id": "50532055802",
     "github_run_attempt": "1",
-    "github_sha": "90ce36ac999eebe5c86534f702294cd2af422919",
+    "github_sha": "acc15a135b9d62509bf3135c3331862fd5d4df5d",
     "baseline_ref": "HEAD"
   },
   "inventory": {
-    "previous_count": 546,
+    "previous_count": 549,
     "current_count": 549,
     "source_counts": {
       "lever": 17,
@@ -16,15 +16,11 @@
     }
   },
   "change_detection": {
-    "meaningful_change_count": 27,
-    "added_count": 3,
+    "meaningful_change_count": 25,
+    "added_count": 0,
     "removed_count": 0,
-    "changed_count": 24,
-    "added_ids": [
-      "workable-608e500da4",
-      "workable-5b5e08fa81",
-      "workable-667a73a3f1"
-    ],
+    "changed_count": 25,
+    "added_ids": [],
     "removed_ids": [],
     "changed": [
       {
@@ -172,23 +168,28 @@
         ]
       },
       {
-        "id": "workable-c02b74c563",
-        "fields": [
-          "lifecycle_state",
-          "hiring_intent_level"
-        ]
-      },
-      {
-        "id": "workable-19275ea428",
-        "fields": [
-          "location"
-        ]
-      },
-      {
         "id": "workable-7ccbd4d842",
         "fields": [
           "hiring_momentum_state",
           "hiring_intent_level"
+        ]
+      },
+      {
+        "id": "workable-608e500da4",
+        "fields": [
+          "hiring_momentum_state"
+        ]
+      },
+      {
+        "id": "workable-5b5e08fa81",
+        "fields": [
+          "hiring_momentum_state"
+        ]
+      },
+      {
+        "id": "workable-667a73a3f1",
+        "fields": [
+          "hiring_momentum_state"
         ]
       }
     ]
@@ -210,7 +211,7 @@
         "REVIEW": 69
       },
       "reopened_after_confirmed_close_count": 7,
-      "changed_within_7d_count": 115,
+      "changed_within_7d_count": 118,
       "thresholds_days": {
         "aging": 30,
         "long_running": 60,
@@ -220,9 +221,9 @@
     },
     "hiring_intent": {
       "signal_level_counts": {
-        "MODERATE_EVIDENCE": 158,
-        "WEAK_EVIDENCE": 374,
-        "STRONG_EVIDENCE": 17
+        "MODERATE_EVIDENCE": 143,
+        "WEAK_EVIDENCE": 391,
+        "STRONG_EVIDENCE": 15
       },
       "score_is_probability": false,
       "ghost_job_classifier": false,
