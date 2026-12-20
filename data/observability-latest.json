@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-20T14:34:47.004Z",
+  "observed_at": "2026-12-20T20:06:50.233Z",
   "run": {
-    "github_run_id": "50637995403",
+    "github_run_id": "50673523163",
     "github_run_attempt": "1",
-    "github_sha": "4211c9737792d2330334fff40ad7e5c2e50bd450",
+    "github_sha": "6525d424b73701640e9fe7e149111500d58d60a7",
     "baseline_ref": "HEAD"
   },
   "inventory": {
-    "previous_count": 549,
-    "current_count": 548,
+    "previous_count": 548,
+    "current_count": 547,
     "source_counts": {
       "lever": 16,
-      "workable_publishable": 642
+      "workable_publishable": 641
     }
   },
   "change_detection": {
-    "meaningful_change_count": 21,
+    "meaningful_change_count": 13,
     "added_count": 0,
     "removed_count": 1,
-    "changed_count": 20,
+    "changed_count": 12,
     "added_ids": [],
     "removed_ids": [
-      "lever-61d74c8cb81b04a48929bdad"
+      "workable-34fc6d3e20"
     ],
     "changed": [
       {
@@ -86,73 +86,16 @@
         ]
       },
       {
-        "id": "workable-34760f4586",
-        "fields": [
-          "lifecycle_state",
-          "lifecycle_stale_risk"
-        ]
-      },
-      {
-        "id": "workable-4228e26267",
-        "fields": [
-          "lifecycle_state",
-          "lifecycle_stale_risk",
-          "hiring_intent_level"
-        ]
-      },
-      {
-        "id": "workable-594506a5c9",
-        "fields": [
-          "lifecycle_state",
-          "lifecycle_stale_risk",
-          "hiring_intent_level"
-        ]
-      },
-      {
         "id": "workable-92408384aa",
         "fields": [
           "location"
         ]
       },
       {
-        "id": "workable-19275ea428",
-        "fields": [
-          "location"
-        ]
-      },
-      {
-        "id": "workable-45f7303d23",
+        "id": "workable-204d22cbe8",
         "fields": [
           "lifecycle_state",
           "hiring_intent_level"
-        ]
-      },
-      {
-        "id": "workable-57dd432c33",
-        "fields": [
-          "freshness_bucket",
-          "lifecycle_state"
-        ]
-      },
-      {
-        "id": "workable-608e500da4",
-        "fields": [
-          "freshness_bucket",
-          "lifecycle_state"
-        ]
-      },
-      {
-        "id": "workable-5b5e08fa81",
-        "fields": [
-          "freshness_bucket",
-          "lifecycle_state"
-        ]
-      },
-      {
-        "id": "workable-667a73a3f1",
-        "fields": [
-          "freshness_bucket",
-          "lifecycle_state"
         ]
       }
     ]
@@ -162,19 +105,19 @@
       "state_counts": {
         "NEW_24H": 12,
         "STALE_RISK_90D": 268,
-        "ACTIVE": 90,
+        "ACTIVE": 89,
         "LONG_RUNNING_60D": 64,
-        "AGING_30D": 78,
-        "FRESH_7D": 22,
+        "AGING_30D": 79,
+        "FRESH_7D": 21,
         "NEW_3D": 14
       },
       "stale_risk_counts": {
-        "LOW": 210,
+        "LOW": 209,
         "ELEVATED": 268,
         "REVIEW": 70
       },
       "reopened_after_confirmed_close_count": 7,
-      "changed_within_7d_count": 118,
+      "changed_within_7d_count": 117,
       "thresholds_days": {
         "aging": 30,
         "long_running": 60,
@@ -184,9 +127,9 @@
     },
     "hiring_intent": {
       "signal_level_counts": {
-        "MODERATE_EVIDENCE": 138,
-        "WEAK_EVIDENCE": 395,
-        "STRONG_EVIDENCE": 15
+        "MODERATE_EVIDENCE": 137,
+        "WEAK_EVIDENCE": 396,
+        "STRONG_EVIDENCE": 14
       },
       "score_is_probability": false,
       "ghost_job_classifier": false,
