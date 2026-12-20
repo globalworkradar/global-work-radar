@@ -1,15 +1,15 @@
 {
   "source": "workable",
-  "snapshot_at": "2026-12-19T23:03:10.335Z",
-  "active_jobs": 171735,
+  "snapshot_at": "2026-12-20T05:03:16.138Z",
+  "active_jobs": 171667,
   "verified_japan_eligible_jobs": 642,
   "japanese_jobs": 1253,
-  "remote_jobs": 50989,
+  "remote_jobs": 51014,
   "candidate_jobs_saved": 642,
-  "new_jobs_since_previous_snapshot": 37,
-  "closed_jobs_confirmed_this_snapshot": 202,
-  "remote_ratio": 0.2969051154394853,
-  "employer_recurrence_count": 4362,
-  "median_observed_survival_days": 75.44559565972222,
+  "new_jobs_since_previous_snapshot": 28,
+  "closed_jobs_confirmed_this_snapshot": 27,
+  "remote_ratio": 0.2971683550129029,
+  "employer_recurrence_count": 4358,
+  "median_observed_survival_days": 75.69566282407408,
   "intelligence_status": "history_available"
 }
