@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T17:56:44.523Z",
-  "source_generated_at": "2026-12-21T17:56:44.281Z",
+  "generated_at": "2026-12-22T02:10:30.231Z",
+  "source_generated_at": "2026-12-22T02:10:30.001Z",
   "brand": "Global Work Radar",
   "purpose": "Turn verified market changes into GWR-owned traffic, explicit buyer-reaction evidence, and revenue opportunities without fabricating publication state.",
   "channel_policy": "GWR_CHANNEL_ONLY",
@@ -32,32 +32,32 @@
     ],
     "revenue_first": true
   },
-  "candidate_count": 12,
+  "candidate_count": 10,
   "candidates": [
     {
-      "candidate_id": "gwr-alert-de801c868110",
+      "candidate_id": "gwr-alert-7c4e163e5278",
       "signal_type": "GWR_ALERT",
       "objective": "qualified_revenue_growth",
-      "score": 104,
-      "source_generated_at": "2026-12-21T17:56:44.281Z",
+      "score": 93,
+      "source_generated_at": "2026-12-22T02:10:30.001Z",
       "claim_scope": "snapshot_change_only_no_hiring_outcome_inference",
       "text": {
-        "x": "【GWR ALERT】SNK｜Russian Localization Specialist - Osaka｜GWR観測内で新規Employer Signal。日本対象可否・公式求人・鮮度を確認して追跡しています。次の変化もGWRで更新。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-de801c868110&q=SNK&…",
-        "bluesky": "GWR ALERT｜SNK｜Russian Localization Specialist - Osaka｜GWR観測内で新規Employer Signal。日本対象可否・公式求人・鮮度を確認して継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-de801c868110&q=SNK&intent=general",
-        "linkedin": "GWR Market Alert SNK｜Russian Localization Specialist - Osaka｜GWR観測内で新規Employer Signal。採用結果の予測ではなく、GWRの検証済み求人スナップショットで確認できた変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-de801c868110&q=SNK&intent=general"
+        "x": "【GWR ALERT】Digital Technology Institute for Development (DTID)｜UNPAID VOLUNTEER - Operations Manager (Capacity Building)｜新着Signal。日本対象可否・公式求人・鮮度を確認して追跡しています。次の変化もGWRで更新。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signa…",
+        "bluesky": "GWR ALERT｜Digital Technology Institute for Development (DTID)｜UNPAID VOLUNTEER - Operations Manager (Capacity Building)｜新着Signal。日本対象可否・公式求人・鮮度を確認して継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-7c4e1…",
+        "linkedin": "GWR Market Alert Digital Technology Institute for Development (DTID)｜UNPAID VOLUNTEER - Operations Manager (Capacity Building)｜新着Signal。採用結果の予測ではなく、GWRの検証済み求人スナップショットで確認できた変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-7c4e163e5278&q=Digital+Technology+Institute+for+Development+%28DTID%29&intent=general"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-de801c868110&q=SNK&intent=general",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-7c4e163e5278&q=Digital+Technology+Institute+for+Development+%28DTID%29&intent=general",
       "evidence": [
         {
-          "job_id": "workable-d52a2e1c42",
-          "employer": "SNK",
-          "title": "Russian Localization Specialist - Osaka",
+          "job_id": "workable-608e500da4",
+          "employer": "Digital Technology Institute for Development (DTID)",
+          "title": "UNPAID VOLUNTEER - Operations Manager (Capacity Building)",
           "source": "Workable",
-          "official_url": "https://apply.workable.com/j/D52A2E1C42",
-          "last_verified_at": "2026-12-21T17:56:16.761Z",
-          "freshness_bucket": "NEW_24H",
-          "hiring_momentum": "NEW_EMPLOYER_SIGNAL",
-          "hiring_delta": 2
+          "official_url": "https://apply.workable.com/j/608E500DA4",
+          "last_verified_at": "2026-12-22T02:10:06.448Z",
+          "freshness_bucket": "NEW_3D",
+          "hiring_momentum": "STEADY",
+          "hiring_delta": 0
         }
       ],
       "measurement_chain": [
@@ -73,29 +73,29 @@
       "rank": 1
     },
     {
-      "candidate_id": "gwr-alert-2c2956fd25c7",
+      "candidate_id": "gwr-alert-7ffbecb67c3e",
       "signal_type": "GWR_ALERT",
       "objective": "qualified_revenue_growth",
-      "score": 104,
-      "source_generated_at": "2026-12-21T17:56:44.281Z",
+      "score": 93,
+      "source_generated_at": "2026-12-22T02:10:30.001Z",
       "claim_scope": "snapshot_change_only_no_hiring_outcome_inference",
       "text": {
-        "x": "【GWR ALERT】SNK｜French Localization Specialist - Osaka｜GWR観測内で新規Employer Signal。日本対象可否・公式求人・鮮度を確認して追跡しています。次の変化もGWRで更新。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-2c2956fd25c7&q=SNK&i…",
-        "bluesky": "GWR ALERT｜SNK｜French Localization Specialist - Osaka｜GWR観測内で新規Employer Signal。日本対象可否・公式求人・鮮度を確認して継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-2c2956fd25c7&q=SNK&intent=general",
-        "linkedin": "GWR Market Alert SNK｜French Localization Specialist - Osaka｜GWR観測内で新規Employer Signal。採用結果の予測ではなく、GWRの検証済み求人スナップショットで確認できた変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-2c2956fd25c7&q=SNK&intent=general"
+        "x": "【GWR ALERT】Digital Technology Institute for Development (DTID)｜UNPAID VOLUNTEER - Head of Strategy (Capacity Building Division)｜新着Signal。日本対象可否・公式求人・鮮度を確認して追跡しています。次の変化もGWRで更新。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gw…",
+        "bluesky": "GWR ALERT｜Digital Technology Institute for Development (DTID)｜UNPAID VOLUNTEER - Head of Strategy (Capacity Building Division)｜新着Signal。日本対象可否・公式求人・鮮度を確認して継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-aler…",
+        "linkedin": "GWR Market Alert Digital Technology Institute for Development (DTID)｜UNPAID VOLUNTEER - Head of Strategy (Capacity Building Division)｜新着Signal。採用結果の予測ではなく、GWRの検証済み求人スナップショットで確認できた変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-7ffbecb67c3e&q=Digital+Technology+Institute+for+Development+%28DTID%29&intent=general"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-2c2956fd25c7&q=SNK&intent=general",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-7ffbecb67c3e&q=Digital+Technology+Institute+for+Development+%28DTID%29&intent=general",
       "evidence": [
         {
-          "job_id": "workable-a674943608",
-          "employer": "SNK",
-          "title": "French Localization Specialist - Osaka",
+          "job_id": "workable-5b5e08fa81",
+          "employer": "Digital Technology Institute for Development (DTID)",
+          "title": "UNPAID VOLUNTEER - Head of Strategy (Capacity Building Division)",
           "source": "Workable",
-          "official_url": "https://apply.workable.com/j/A674943608",
-          "last_verified_at": "2026-12-21T17:56:16.761Z",
-          "freshness_bucket": "NEW_24H",
-          "hiring_momentum": "NEW_EMPLOYER_SIGNAL",
-          "hiring_delta": 2
+          "official_url": "https://apply.workable.com/j/5B5E08FA81",
+          "last_verified_at": "2026-12-22T02:10:06.448Z",
+          "freshness_bucket": "NEW_3D",
+          "hiring_momentum": "STEADY",
+          "hiring_delta": 0
         }
       ],
       "measurement_chain": [
@@ -111,29 +111,29 @@
       "rank": 2
     },
     {
-      "candidate_id": "gwr-alert-1f5c41517a0a",
+      "candidate_id": "gwr-alert-a9f3c484ada3",
       "signal_type": "GWR_ALERT",
       "objective": "qualified_revenue_growth",
-      "score": 100,
-      "source_generated_at": "2026-12-21T17:56:44.281Z",
+      "score": 93,
+      "source_generated_at": "2026-12-22T02:10:30.001Z",
       "claim_scope": "snapshot_change_only_no_hiring_outcome_inference",
       "text": {
-        "x": "【GWR ALERT】AI Robot Association｜STR-015 Manager, AI Robot Tele-Operation Team l AIロボットテレオペレーション チームマネージャー｜前回スナップショット比 +2。日本対象可否・公式求人・鮮度を確認して追跡しています。次の変化もGWRで更新。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&…",
-        "bluesky": "GWR ALERT｜AI Robot Association｜STR-015 Manager, AI Robot Tele-Operation Team l AIロボットテレオペレーション チームマネージャー｜前回スナップショット比 +2。日本対象可否・公式求人・鮮度を確認して継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-1f5c41517a0a&q…",
-        "linkedin": "GWR Market Alert AI Robot Association｜STR-015 Manager, AI Robot Tele-Operation Team l AIロボットテレオペレーション チームマネージャー｜前回スナップショット比 +2。採用結果の予測ではなく、GWRの検証済み求人スナップショットで確認できた変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-1f5c41517a0a&q=AI+Robot+Association&intent=general"
+        "x": "【GWR ALERT】Digital Technology Institute for Development (DTID)｜UNPAID VOLUNTEER - Communications/ Partnerships Manager (Capacity Building)｜新着Signal。日本対象可否・公式求人・鮮度を確認して追跡しています。次の変化もGWRで更新。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_…",
+        "bluesky": "GWR ALERT｜Digital Technology Institute for Development (DTID)｜UNPAID VOLUNTEER - Communications/ Partnerships Manager (Capacity Building)｜新着Signal。日本対象可否・公式求人・鮮度を確認して継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_conte…",
+        "linkedin": "GWR Market Alert Digital Technology Institute for Development (DTID)｜UNPAID VOLUNTEER - Communications/ Partnerships Manager (Capacity Building)｜新着Signal。採用結果の予測ではなく、GWRの検証済み求人スナップショットで確認できた変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-a9f3c484ada3&q=Digital+Technology+Institute+for+Development+%28DTID%29&intent=general"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-1f5c41517a0a&q=AI+Robot+Association&intent=general",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-a9f3c484ada3&q=Digital+Technology+Institute+for+Development+%28DTID%29&intent=general",
       "evidence": [
         {
-          "job_id": "workable-c3fc45d8e2",
-          "employer": "AI Robot Association",
-          "title": "STR-015 Manager, AI Robot Tele-Operation Team l AIロボットテレオペレーション チームマネージャー",
+          "job_id": "workable-667a73a3f1",
+          "employer": "Digital Technology Institute for Development (DTID)",
+          "title": "UNPAID VOLUNTEER - Communications/ Partnerships Manager (Capacity Building)",
           "source": "Workable",
-          "official_url": "https://apply.workable.com/j/C3FC45D8E2",
-          "last_verified_at": "2026-12-21T17:56:16.761Z",
-          "freshness_bucket": "NEW_24H",
-          "hiring_momentum": "HIRING_UP",
-          "hiring_delta": 2
+          "official_url": "https://apply.workable.com/j/667A73A3F1",
+          "last_verified_at": "2026-12-22T02:10:06.448Z",
+          "freshness_bucket": "NEW_3D",
+          "hiring_momentum": "STEADY",
+          "hiring_delta": 0
         }
       ],
       "measurement_chain": [
@@ -149,29 +149,29 @@
       "rank": 3
     },
     {
-      "candidate_id": "gwr-alert-94d16ae9e362",
+      "candidate_id": "gwr-alert-2ba3f5ed186d",
       "signal_type": "GWR_ALERT",
       "objective": "qualified_revenue_growth",
-      "score": 100,
-      "source_generated_at": "2026-12-21T17:56:44.281Z",
+      "score": 90,
+      "source_generated_at": "2026-12-22T02:10:30.001Z",
       "claim_scope": "snapshot_change_only_no_hiring_outcome_inference",
       "text": {
-        "x": "【GWR ALERT】AI Robot Association｜R&D-042 【業務委託】フルスタックエンジニア (家庭環境ロボットの遠隔操作・利用者向けアプリケーション)｜前回スナップショット比 +2。日本対象可否・公式求人・鮮度を確認して追跡しています。次の変化もGWRで更新。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-al…",
-        "bluesky": "GWR ALERT｜AI Robot Association｜R&D-042 【業務委託】フルスタックエンジニア (家庭環境ロボットの遠隔操作・利用者向けアプリケーション)｜前回スナップショット比 +2。日本対象可否・公式求人・鮮度を確認して継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-94d16ae9e362&q=AI+Robot+Associat…",
-        "linkedin": "GWR Market Alert AI Robot Association｜R&D-042 【業務委託】フルスタックエンジニア (家庭環境ロボットの遠隔操作・利用者向けアプリケーション)｜前回スナップショット比 +2。採用結果の予測ではなく、GWRの検証済み求人スナップショットで確認できた変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-94d16ae9e362&q=AI+Robot+Association&intent=general"
+        "x": "【GWR ALERT】RWS TrainAI｜AI Data Specialist - Japanese｜新着Signal。日本対象可否・公式求人・鮮度を確認して追跡しています。次の変化もGWRで更新。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-2ba3f5ed186d&q=RWS+TrainAI&intent=gen…",
+        "bluesky": "GWR ALERT｜RWS TrainAI｜AI Data Specialist - Japanese｜新着Signal。日本対象可否・公式求人・鮮度を確認して継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-2ba3f5ed186d&q=RWS+TrainAI&intent=general",
+        "linkedin": "GWR Market Alert RWS TrainAI｜AI Data Specialist - Japanese｜新着Signal。採用結果の予測ではなく、GWRの検証済み求人スナップショットで確認できた変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-2ba3f5ed186d&q=RWS+TrainAI&intent=general"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-94d16ae9e362&q=AI+Robot+Association&intent=general",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-alert-2ba3f5ed186d&q=RWS+TrainAI&intent=general",
       "evidence": [
         {
-          "job_id": "workable-16a21b1c0c",
-          "employer": "AI Robot Association",
-          "title": "R&D-042 【業務委託】フルスタックエンジニア (家庭環境ロボットの遠隔操作・利用者向けアプリケーション)",
-          "source": "Workable",
-          "official_url": "https://apply.workable.com/j/16A21B1C0C",
-          "last_verified_at": "2026-12-21T17:56:16.761Z",
+          "job_id": "lever-d260f27c2b2c937206a47fee",
+          "employer": "RWS TrainAI",
+          "title": "AI Data Specialist - Japanese",
+          "source": "Lever / RWS TrainAI",
+          "official_url": "https://jobs.lever.co/rws/726a3bbc-1a36-48a2-84eb-24a43f5af088/apply",
+          "last_verified_at": "2026-12-22T02:09:34.403Z",
           "freshness_bucket": "NEW_24H",
-          "hiring_momentum": "HIRING_UP",
-          "hiring_delta": 2
+          "hiring_momentum": "STEADY",
+          "hiring_delta": 0
         }
       ],
       "measurement_chain": [
@@ -187,29 +187,29 @@
       "rank": 4
     },
     {
-      "candidate_id": "gwr-open-8e7f7a0343ce",
+      "candidate_id": "gwr-open-236d56af7b7b",
       "signal_type": "GWR_OPEN",
       "objective": "qualified_revenue_growth",
-      "score": 97,
-      "source_generated_at": "2026-12-21T17:56:44.281Z",
+      "score": 86,
+      "source_generated_at": "2026-12-22T02:10:30.001Z",
       "claim_scope": "verified_active_structured_facts_only",
       "text": {
-        "x": "【GWR OPEN】Russian Localization Specialist - Osaka｜SNK｜Osaka, Osaka, JP。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-8e7f7a0343ce&q=SNK&intent=…",
-        "bluesky": "GWR OPEN｜Russian Localization Specialist - Osaka｜SNK｜Osaka, Osaka, JP。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-8e7f7a0343ce&q=SNK&intent=general",
-        "linkedin": "Global Work Radarで新しい求人Signalを確認。 Russian Localization Specialist - Osaka｜SNK｜Osaka, Osaka, JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-8e7f7a0343ce&q=SNK&intent=general"
+        "x": "【GWR OPEN】UNPAID VOLUNTEER - Operations Manager (Capacity Building)｜Digital Technology Institute for Development (DTID)｜JP。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_gr…",
+        "bluesky": "GWR OPEN｜UNPAID VOLUNTEER - Operations Manager (Capacity Building)｜Digital Technology Institute for Development (DTID)｜JP。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open…",
+        "linkedin": "Global Work Radarで新しい求人Signalを確認。 UNPAID VOLUNTEER - Operations Manager (Capacity Building)｜Digital Technology Institute for Development (DTID)｜JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-236d56af7b7b&q=Digital+Technology+Institute+for+Development+%28DTID%29&intent=remote"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-8e7f7a0343ce&q=SNK&intent=general",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-236d56af7b7b&q=Digital+Technology+Institute+for+Development+%28DTID%29&intent=remote",
       "evidence": [
         {
-          "job_id": "workable-d52a2e1c42",
-          "employer": "SNK",
-          "title": "Russian Localization Specialist - Osaka",
+          "job_id": "workable-608e500da4",
+          "employer": "Digital Technology Institute for Development (DTID)",
+          "title": "UNPAID VOLUNTEER - Operations Manager (Capacity Building)",
           "source": "Workable",
-          "official_url": "https://apply.workable.com/j/D52A2E1C42",
-          "last_verified_at": "2026-12-21T17:56:16.761Z",
-          "freshness_bucket": "NEW_24H",
-          "hiring_momentum": "NEW_EMPLOYER_SIGNAL",
-          "hiring_delta": 2
+          "official_url": "https://apply.workable.com/j/608E500DA4",
+          "last_verified_at": "2026-12-22T02:10:06.448Z",
+          "freshness_bucket": "NEW_3D",
+          "hiring_momentum": "STEADY",
+          "hiring_delta": 0
         }
       ],
       "measurement_chain": [
@@ -225,29 +225,29 @@
       "rank": 5
     },
     {
-      "candidate_id": "gwr-open-af54f524d7a9",
+      "candidate_id": "gwr-open-b574137125d1",
       "signal_type": "GWR_OPEN",
       "objective": "qualified_revenue_growth",
-      "score": 97,
-      "source_generated_at": "2026-12-21T17:56:44.281Z",
+      "score": 86,
+      "source_generated_at": "2026-12-22T02:10:30.001Z",
       "claim_scope": "verified_active_structured_facts_only",
       "text": {
-        "x": "【GWR OPEN】French Localization Specialist - Osaka｜SNK｜Osaka, Osaka, JP。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-af54f524d7a9&q=SNK&intent=g…",
-        "bluesky": "GWR OPEN｜French Localization Specialist - Osaka｜SNK｜Osaka, Osaka, JP。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-af54f524d7a9&q=SNK&intent=general",
-        "linkedin": "Global Work Radarで新しい求人Signalを確認。 French Localization Specialist - Osaka｜SNK｜Osaka, Osaka, JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-af54f524d7a9&q=SNK&intent=general"
+        "x": "【GWR OPEN】UNPAID VOLUNTEER - Head of Strategy (Capacity Building Division)｜Digital Technology Institute for Development (DTID)｜JP。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_si…",
+        "bluesky": "GWR OPEN｜UNPAID VOLUNTEER - Head of Strategy (Capacity Building Division)｜Digital Technology Institute for Development (DTID)｜JP。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=g…",
+        "linkedin": "Global Work Radarで新しい求人Signalを確認。 UNPAID VOLUNTEER - Head of Strategy (Capacity Building Division)｜Digital Technology Institute for Development (DTID)｜JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-b574137125d1&q=Digital+Technology+Institute+for+Development+%28DTID%29&intent=remote"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-af54f524d7a9&q=SNK&intent=general",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-b574137125d1&q=Digital+Technology+Institute+for+Development+%28DTID%29&intent=remote",
       "evidence": [
         {
-          "job_id": "workable-a674943608",
-          "employer": "SNK",
-          "title": "French Localization Specialist - Osaka",
+          "job_id": "workable-5b5e08fa81",
+          "employer": "Digital Technology Institute for Development (DTID)",
+          "title": "UNPAID VOLUNTEER - Head of Strategy (Capacity Building Division)",
           "source": "Workable",
-          "official_url": "https://apply.workable.com/j/A674943608",
-          "last_verified_at": "2026-12-21T17:56:16.761Z",
-          "freshness_bucket": "NEW_24H",
-          "hiring_momentum": "NEW_EMPLOYER_SIGNAL",
-          "hiring_delta": 2
+          "official_url": "https://apply.workable.com/j/5B5E08FA81",
+          "last_verified_at": "2026-12-22T02:10:06.448Z",
+          "freshness_bucket": "NEW_3D",
+          "hiring_momentum": "STEADY",
+          "hiring_delta": 0
         }
       ],
       "measurement_chain": [
@@ -263,29 +263,29 @@
       "rank": 6
     },
     {
-      "candidate_id": "gwr-open-a7da1d03da97",
+      "candidate_id": "gwr-open-71a3d933385f",
       "signal_type": "GWR_OPEN",
       "objective": "qualified_revenue_growth",
-      "score": 93,
-      "source_generated_at": "2026-12-21T17:56:44.281Z",
+      "score": 86,
+      "source_generated_at": "2026-12-22T02:10:30.001Z",
       "claim_scope": "verified_active_structured_facts_only",
       "text": {
-        "x": "【GWR OPEN】STR-015 Manager, AI Robot Tele-Operation Team l AIロボットテレオペレーション チームマネージャー｜AI Robot Association｜Heiwajima, Tokyo, JP。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal…",
-        "bluesky": "GWR OPEN｜STR-015 Manager, AI Robot Tele-Operation Team l AIロボットテレオペレーション チームマネージャー｜AI Robot Association｜Heiwajima, Tokyo, JP。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-o…",
-        "linkedin": "Global Work Radarで新しい求人Signalを確認。 STR-015 Manager, AI Robot Tele-Operation Team l AIロボットテレオペレーション チームマネージャー｜AI Robot Association｜Heiwajima, Tokyo, JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-a7da1d03da97&q=AI+Robot+Association&intent=general"
+        "x": "【GWR OPEN】UNPAID VOLUNTEER - Communications/ Partnerships Manager (Capacity Building)｜Digital Technology Institute for Development (DTID)｜JP。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_camp…",
+        "bluesky": "GWR OPEN｜UNPAID VOLUNTEER - Communications/ Partnerships Manager (Capacity Building)｜Digital Technology Institute for Development (DTID)｜JP。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&ut…",
+        "linkedin": "Global Work Radarで新しい求人Signalを確認。 UNPAID VOLUNTEER - Communications/ Partnerships Manager (Capacity Building)｜Digital Technology Institute for Development (DTID)｜JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-71a3d933385f&q=Digital+Technology+Institute+for+Development+%28DTID%29&intent=remote"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-a7da1d03da97&q=AI+Robot+Association&intent=general",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-71a3d933385f&q=Digital+Technology+Institute+for+Development+%28DTID%29&intent=remote",
       "evidence": [
         {
-          "job_id": "workable-c3fc45d8e2",
-          "employer": "AI Robot Association",
-          "title": "STR-015 Manager, AI Robot Tele-Operation Team l AIロボットテレオペレーション チームマネージャー",
+          "job_id": "workable-667a73a3f1",
+          "employer": "Digital Technology Institute for Development (DTID)",
+          "title": "UNPAID VOLUNTEER - Communications/ Partnerships Manager (Capacity Building)",
           "source": "Workable",
-          "official_url": "https://apply.workable.com/j/C3FC45D8E2",
-          "last_verified_at": "2026-12-21T17:56:16.761Z",
-          "freshness_bucket": "NEW_24H",
-          "hiring_momentum": "HIRING_UP",
-          "hiring_delta": 2
+          "official_url": "https://apply.workable.com/j/667A73A3F1",
+          "last_verified_at": "2026-12-22T02:10:06.448Z",
+          "freshness_bucket": "NEW_3D",
+          "hiring_momentum": "STEADY",
+          "hiring_delta": 0
         }
       ],
       "measurement_chain": [
@@ -301,29 +301,29 @@
       "rank": 7
     },
     {
-      "candidate_id": "gwr-open-8c5dfc4466c6",
+      "candidate_id": "gwr-open-612c40a17c1f",
       "signal_type": "GWR_OPEN",
       "objective": "qualified_revenue_growth",
-      "score": 93,
-      "source_generated_at": "2026-12-21T17:56:44.281Z",
+      "score": 83,
+      "source_generated_at": "2026-12-22T02:10:30.001Z",
       "claim_scope": "verified_active_structured_facts_only",
       "text": {
-        "x": "【GWR OPEN】R&D-042 【業務委託】フルスタックエンジニア (家庭環境ロボットの遠隔操作・利用者向けアプリケーション)｜AI Robot Association｜Heiwajima, Tokyo, JP。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_conten…",
-        "bluesky": "GWR OPEN｜R&D-042 【業務委託】フルスタックエンジニア (家庭環境ロボットの遠隔操作・利用者向けアプリケーション)｜AI Robot Association｜Heiwajima, Tokyo, JP。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-8c5dfc4466c6&q…",
-        "linkedin": "Global Work Radarで新しい求人Signalを確認。 R&D-042 【業務委託】フルスタックエンジニア (家庭環境ロボットの遠隔操作・利用者向けアプリケーション)｜AI Robot Association｜Heiwajima, Tokyo, JP 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-8c5dfc4466c6&q=AI+Robot+Association&intent=general"
+        "x": "【GWR OPEN】AI Data Specialist - Japanese｜RWS TrainAI｜Tokyo。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-612c40a17c1f&q=RWS+TrainAI&intent=gener…",
+        "bluesky": "GWR OPEN｜AI Data Specialist - Japanese｜RWS TrainAI｜Tokyo。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-612c40a17c1f&q=RWS+TrainAI&intent=general",
+        "linkedin": "Global Work Radarで新しい求人Signalを確認。 AI Data Specialist - Japanese｜RWS TrainAI｜Tokyo 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-612c40a17c1f&q=RWS+TrainAI&intent=general"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-8c5dfc4466c6&q=AI+Robot+Association&intent=general",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-612c40a17c1f&q=RWS+TrainAI&intent=general",
       "evidence": [
         {
-          "job_id": "workable-16a21b1c0c",
-          "employer": "AI Robot Association",
-          "title": "R&D-042 【業務委託】フルスタックエンジニア (家庭環境ロボットの遠隔操作・利用者向けアプリケーション)",
-          "source": "Workable",
-          "official_url": "https://apply.workable.com/j/16A21B1C0C",
-          "last_verified_at": "2026-12-21T17:56:16.761Z",
+          "job_id": "lever-d260f27c2b2c937206a47fee",
+          "employer": "RWS TrainAI",
+          "title": "AI Data Specialist - Japanese",
+          "source": "Lever / RWS TrainAI",
+          "official_url": "https://jobs.lever.co/rws/726a3bbc-1a36-48a2-84eb-24a43f5af088/apply",
+          "last_verified_at": "2026-12-22T02:09:34.403Z",
           "freshness_bucket": "NEW_24H",
-          "hiring_momentum": "HIRING_UP",
-          "hiring_delta": 2
+          "hiring_momentum": "STEADY",
+          "hiring_delta": 0
         }
       ],
       "measurement_chain": [
@@ -339,29 +339,29 @@
       "rank": 8
     },
     {
-      "candidate_id": "gwr-open-8005f95e029d",
+      "candidate_id": "gwr-open-c0d3233710c2",
       "signal_type": "GWR_OPEN",
       "objective": "qualified_revenue_growth",
-      "score": 92,
-      "source_generated_at": "2026-12-21T17:56:44.281Z",
+      "score": 83,
+      "source_generated_at": "2026-12-22T02:10:30.001Z",
       "claim_scope": "verified_active_structured_facts_only",
       "text": {
-        "x": "【GWR OPEN】Ads Quality Rater - Japanese | 広告品質評価者 - 日本語｜Welo Global｜Japan。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-8005f95e029d&q=Welo+Glob…",
-        "bluesky": "GWR OPEN｜Ads Quality Rater - Japanese | 広告品質評価者 - 日本語｜Welo Global｜Japan。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-8005f95e029d&q=Welo+Global&intent=general",
-        "linkedin": "Global Work Radarで新しい求人Signalを確認。 Ads Quality Rater - Japanese | 広告品質評価者 - 日本語｜Welo Global｜Japan 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-8005f95e029d&q=Welo+Global&intent=general"
+        "x": "【GWR OPEN】Search Engine Evaluator - Japanese (Japan)｜RWS TrainAI｜Tokyo。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-c0d3233710c2&q=RWS+TrainAI…",
+        "bluesky": "GWR OPEN｜Search Engine Evaluator - Japanese (Japan)｜RWS TrainAI｜Tokyo。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-c0d3233710c2&q=RWS+TrainAI&intent=general",
+        "linkedin": "Global Work Radarで新しい求人Signalを確認。 Search Engine Evaluator - Japanese (Japan)｜RWS TrainAI｜Tokyo 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-c0d3233710c2&q=RWS+TrainAI&intent=general"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-8005f95e029d&q=Welo+Global&intent=general",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-c0d3233710c2&q=RWS+TrainAI&intent=general",
       "evidence": [
         {
-          "job_id": "lever-8357038fe4991a67910f01ef",
-          "employer": "Welo Global",
-          "title": "Ads Quality Rater - Japanese | 広告品質評価者 - 日本語",
-          "source": "Lever / Welo Global",
-          "official_url": "https://jobs.lever.co/weloglobal/66c7a0de-67a3-49a2-b9d2-0e65780c296e/apply",
-          "last_verified_at": "2026-12-21T17:55:48.246Z",
+          "job_id": "lever-7f2322089d9e75091e9559f3",
+          "employer": "RWS TrainAI",
+          "title": "Search Engine Evaluator - Japanese (Japan)",
+          "source": "Lever / RWS TrainAI",
+          "official_url": "https://jobs.lever.co/rws/e960893d-081d-410e-9888-392e06924c26/apply",
+          "last_verified_at": "2026-12-22T02:09:34.403Z",
           "freshness_bucket": "NEW_24H",
-          "hiring_momentum": "HIRING_UP",
-          "hiring_delta": 1
+          "hiring_momentum": "STEADY",
+          "hiring_delta": 0
         }
       ],
       "measurement_chain": [
@@ -377,29 +377,29 @@
       "rank": 9
     },
     {
-      "candidate_id": "gwr-open-06b26e083945",
+      "candidate_id": "gwr-open-629b2f33105a",
       "signal_type": "GWR_OPEN",
       "objective": "qualified_revenue_growth",
-      "score": 92,
-      "source_generated_at": "2026-12-21T17:56:44.281Z",
+      "score": 83,
+      "source_generated_at": "2026-12-22T02:10:30.001Z",
       "claim_scope": "verified_active_structured_facts_only",
       "text": {
-        "x": "【GWR OPEN】AI Trainers Network - Japanese | 日本語AIトレーナー人材ネットワーク｜Welo Global｜Japan。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-06b26e083945&q=We…",
-        "bluesky": "GWR OPEN｜AI Trainers Network - Japanese | 日本語AIトレーナー人材ネットワーク｜Welo Global｜Japan。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-06b26e083945&q=Welo+Global&intent=general",
-        "linkedin": "Global Work Radarで新しい求人Signalを確認。 AI Trainers Network - Japanese | 日本語AIトレーナー人材ネットワーク｜Welo Global｜Japan 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-06b26e083945&q=Welo+Global&intent=general"
+        "x": "【GWR OPEN】Ads Quality Rater - Japanese | 広告品質評価者 - 日本語｜Welo Global｜Japan。公式求人の確認先まで検証済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-629b2f33105a&q=Welo+Glob…",
+        "bluesky": "GWR OPEN｜Ads Quality Rater - Japanese | 広告品質評価者 - 日本語｜Welo Global｜Japan。公式求人まで確認済み。GWRは日本から確認できる海外求人の変化を継続観測中。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-629b2f33105a&q=Welo+Global&intent=general",
+        "linkedin": "Global Work Radarで新しい求人Signalを確認。 Ads Quality Rater - Japanese | 広告品質評価者 - 日本語｜Welo Global｜Japan 公開対象はVERIFIED ACTIVEかつ公式応募先を確認できたものに限定しています。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-629b2f33105a&q=Welo+Global&intent=general"
       },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-06b26e083945&q=Welo+Global&intent=general",
+      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-open-629b2f33105a&q=Welo+Global&intent=general",
       "evidence": [
         {
-          "job_id": "lever-2f6b2207dd69b125b7fa29db",
+          "job_id": "lever-8357038fe4991a67910f01ef",
           "employer": "Welo Global",
-          "title": "AI Trainers Network - Japanese | 日本語AIトレーナー人材ネットワーク",
+          "title": "Ads Quality Rater - Japanese | 広告品質評価者 - 日本語",
           "source": "Lever / Welo Global",
-          "official_url": "https://jobs.lever.co/weloglobal/4f800f21-f75e-4721-add9-4cfbdbd60a98/apply",
-          "last_verified_at": "2026-12-21T17:55:48.246Z",
+          "official_url": "https://jobs.lever.co/weloglobal/66c7a0de-67a3-49a2-b9d2-0e65780c296e/apply",
+          "last_verified_at": "2026-12-22T02:09:34.403Z",
           "freshness_bucket": "NEW_24H",
-          "hiring_momentum": "HIRING_UP",
-          "hiring_delta": 1
+          "hiring_momentum": "STEADY",
+          "hiring_delta": 0
         }
       ],
       "measurement_chain": [
@@ -413,126 +413,6 @@
       "publish_state": "CANDIDATE_NOT_PUBLISHED",
       "channel_rule": "GWR_CHANNEL_ONLY",
       "rank": 10
-    },
-    {
-      "candidate_id": "gwr-shift-c4a8fa05e56b",
-      "signal_type": "GWR_SHIFT",
-      "objective": "qualified_revenue_growth",
-      "score": 86,
-      "source_generated_at": "2026-12-21T17:56:44.281Z",
-      "claim_scope": "verified_inventory_snapshot_delta_only",
-      "text": {
-        "x": "【GWR SHIFT】AI Robot Association：GWR確認求人 52→54（+2）。採用成否の予測ではなく、検証済み公開求人のスナップショット変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-shift-c4a8fa05e56b&q=AI+Robot+Association&intent=general",
-        "bluesky": "GWR SHIFT｜AI Robot Association：GWR確認求人 52→54（+2）。検証済み公開求人のスナップショット変化として継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-shift-c4a8fa05e56b&q=AI+Robot+Association&intent=general",
-        "linkedin": "GWR Market Shift AI Robot Association：GWR確認求人 52→54（+2）。企業の採用意欲や採用成否を断定せず、VERIFIED ACTIVE求人の差分として追跡します。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-shift-c4a8fa05e56b&q=AI+Robot+Association&intent=general"
-      },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-shift-c4a8fa05e56b&q=AI+Robot+Association&intent=general",
-      "evidence": [
-        {
-          "job_id": "workable-6b151a6914",
-          "employer": "AI Robot Association",
-          "title": "R&D-014 Intern Research Scientist (VLAs)",
-          "source": "Workable",
-          "official_url": "https://apply.workable.com/j/6B151A6914",
-          "last_verified_at": "2026-12-21T17:56:16.761Z",
-          "freshness_bucket": "LONG_RUNNING",
-          "hiring_momentum": "HIRING_UP",
-          "hiring_delta": 2
-        },
-        {
-          "job_id": "workable-d27bc4d685",
-          "employer": "AI Robot Association",
-          "title": "R&D-013 Junior Research Scientist (VLAs)",
-          "source": "Workable",
-          "official_url": "https://apply.workable.com/j/D27BC4D685",
-          "last_verified_at": "2026-12-21T17:56:16.761Z",
-          "freshness_bucket": "LONG_RUNNING",
-          "hiring_momentum": "HIRING_UP",
-          "hiring_delta": 2
-        },
-        {
-          "job_id": "workable-450c7cea45",
-          "employer": "AI Robot Association",
-          "title": "R&D-012 Research Scientist (VLAs)",
-          "source": "Workable",
-          "official_url": "https://apply.workable.com/j/450C7CEA45",
-          "last_verified_at": "2026-12-21T17:56:16.761Z",
-          "freshness_bucket": "LONG_RUNNING",
-          "hiring_momentum": "HIRING_UP",
-          "hiring_delta": 2
-        },
-        {
-          "job_id": "workable-d71790711b",
-          "employer": "AI Robot Association",
-          "title": "R&D-011 Senior Research Scientist (VLAs)",
-          "source": "Workable",
-          "official_url": "https://apply.workable.com/j/D71790711B",
-          "last_verified_at": "2026-12-21T17:56:16.761Z",
-          "freshness_bucket": "LONG_RUNNING",
-          "hiring_momentum": "HIRING_UP",
-          "hiring_delta": 2
-        }
-      ],
-      "measurement_chain": [
-        "social_publish",
-        "gwr_visit",
-        "gwr_return_visit",
-        "gwr_search",
-        "gwr_buyer_reaction",
-        "gwr_official_apply_click"
-      ],
-      "publish_state": "CANDIDATE_NOT_PUBLISHED",
-      "channel_rule": "GWR_CHANNEL_ONLY",
-      "rank": 11
-    },
-    {
-      "candidate_id": "gwr-shift-7ebcc6ccacf5",
-      "signal_type": "GWR_SHIFT",
-      "objective": "qualified_revenue_growth",
-      "score": 82,
-      "source_generated_at": "2026-12-21T17:56:44.281Z",
-      "claim_scope": "verified_inventory_snapshot_delta_only",
-      "text": {
-        "x": "【GWR SHIFT】SNK：GWR確認求人 0→2（+2）。採用成否の予測ではなく、検証済み公開求人のスナップショット変化です。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-shift-7ebcc6ccacf5&q=SNK&intent=general",
-        "bluesky": "GWR SHIFT｜SNK：GWR確認求人 0→2（+2）。検証済み公開求人のスナップショット変化として継続追跡。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-shift-7ebcc6ccacf5&q=SNK&intent=general",
-        "linkedin": "GWR Market Shift SNK：GWR確認求人 0→2（+2）。企業の採用意欲や採用成否を断定せず、VERIFIED ACTIVE求人の差分として追跡します。 https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-shift-7ebcc6ccacf5&q=SNK&intent=general"
-      },
-      "destination_url": "https://global-work-radar.pages.dev/?japan=1&utm_source=social&utm_medium=organic&utm_campaign=gwr_signal_growth&utm_content=gwr-shift-7ebcc6ccacf5&q=SNK&intent=general",
-      "evidence": [
-        {
-          "job_id": "workable-d52a2e1c42",
-          "employer": "SNK",
-          "title": "Russian Localization Specialist - Osaka",
-          "source": "Workable",
-          "official_url": "https://apply.workable.com/j/D52A2E1C42",
-          "last_verified_at": "2026-12-21T17:56:16.761Z",
-          "freshness_bucket": "NEW_24H",
-          "hiring_momentum": "NEW_EMPLOYER_SIGNAL",
-          "hiring_delta": 2
-        },
-        {
-          "job_id": "workable-a674943608",
-          "employer": "SNK",
-          "title": "French Localization Specialist - Osaka",
-          "source": "Workable",
-          "official_url": "https://apply.workable.com/j/A674943608",
-          "last_verified_at": "2026-12-21T17:56:16.761Z",
-          "freshness_bucket": "NEW_24H",
-          "hiring_momentum": "NEW_EMPLOYER_SIGNAL",
-          "hiring_delta": 2
-        }
-      ],
-      "measurement_chain": [
-        "social_publish",
-        "gwr_visit",
-        "gwr_return_visit",
-        "gwr_search",
-        "gwr_buyer_reaction",
-        "gwr_official_apply_click"
-      ],
-      "publish_state": "CANDIDATE_NOT_PUBLISHED",
-      "channel_rule": "GWR_CHANNEL_ONLY",
-      "rank": 12
     }
   ]
 }
