@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-26T14:56:04.642Z",
+  "observed_at": "2026-12-26T23:42:12.592Z",
   "run": {
-    "github_run_id": "51964218612",
+    "github_run_id": "52026323871",
     "github_run_attempt": "1",
-    "github_sha": "d0b884792ae47028db78c0d28e721a4f66fff829",
+    "github_sha": "2c2c4dd35c41f4aafa435187057e41b2ec316d4e",
     "baseline_ref": "HEAD"
   },
   "inventory": {
@@ -16,24 +16,13 @@
     }
   },
   "change_detection": {
-    "meaningful_change_count": 23,
-    "added_count": 1,
-    "removed_count": 1,
-    "changed_count": 21,
-    "added_ids": [
-      "workable-57db724459"
-    ],
-    "removed_ids": [
-      "workable-1049763d42"
-    ],
+    "meaningful_change_count": 2,
+    "added_count": 0,
+    "removed_count": 0,
+    "changed_count": 2,
+    "added_ids": [],
+    "removed_ids": [],
     "changed": [
-      {
-        "id": "workable-d10bcc41cb",
-        "fields": [
-          "lifecycle_state",
-          "lifecycle_stale_risk"
-        ]
-      },
       {
         "id": "workable-92408384aa",
         "fields": [
@@ -41,139 +30,9 @@
         ]
       },
       {
-        "id": "workable-608e500da4",
+        "id": "workable-19275ea428",
         "fields": [
-          "freshness_bucket",
-          "lifecycle_state",
-          "hiring_intent_level"
-        ]
-      },
-      {
-        "id": "workable-5b5e08fa81",
-        "fields": [
-          "freshness_bucket",
-          "lifecycle_state",
-          "hiring_intent_level"
-        ]
-      },
-      {
-        "id": "workable-667a73a3f1",
-        "fields": [
-          "freshness_bucket",
-          "lifecycle_state",
-          "hiring_intent_level"
-        ]
-      },
-      {
-        "id": "workable-664242377e",
-        "fields": [
-          "freshness_bucket",
-          "lifecycle_state"
-        ]
-      },
-      {
-        "id": "workable-d559a11f60",
-        "fields": [
-          "freshness_bucket",
-          "lifecycle_state"
-        ]
-      },
-      {
-        "id": "workable-d888760f30",
-        "fields": [
-          "freshness_bucket",
-          "lifecycle_state"
-        ]
-      },
-      {
-        "id": "workable-43dacfeb6e",
-        "fields": [
-          "freshness_bucket",
-          "lifecycle_state"
-        ]
-      },
-      {
-        "id": "workable-78c338f873",
-        "fields": [
-          "freshness_bucket",
-          "lifecycle_state"
-        ]
-      },
-      {
-        "id": "workable-cef23f83c3",
-        "fields": [
-          "freshness_bucket",
-          "lifecycle_state"
-        ]
-      },
-      {
-        "id": "workable-2ef8c82b09",
-        "fields": [
-          "freshness_bucket",
-          "lifecycle_state"
-        ]
-      },
-      {
-        "id": "workable-54c8ebaa07",
-        "fields": [
-          "freshness_bucket",
-          "lifecycle_state"
-        ]
-      },
-      {
-        "id": "workable-8e43eec617",
-        "fields": [
-          "freshness_bucket",
-          "lifecycle_state"
-        ]
-      },
-      {
-        "id": "workable-5390ba1808",
-        "fields": [
-          "freshness_bucket",
-          "lifecycle_state"
-        ]
-      },
-      {
-        "id": "workable-d5ac411800",
-        "fields": [
-          "freshness_bucket",
-          "lifecycle_state"
-        ]
-      },
-      {
-        "id": "workable-628152bfc5",
-        "fields": [
-          "freshness_bucket",
-          "lifecycle_state"
-        ]
-      },
-      {
-        "id": "workable-b0f69c7bbe",
-        "fields": [
-          "freshness_bucket",
-          "lifecycle_state"
-        ]
-      },
-      {
-        "id": "workable-f3bf248fd9",
-        "fields": [
-          "freshness_bucket",
-          "lifecycle_state"
-        ]
-      },
-      {
-        "id": "workable-bf177a7afe",
-        "fields": [
-          "freshness_bucket",
-          "lifecycle_state"
-        ]
-      },
-      {
-        "id": "workable-97100e5162",
-        "fields": [
-          "freshness_bucket",
-          "lifecycle_state"
+          "location"
         ]
       }
     ]
