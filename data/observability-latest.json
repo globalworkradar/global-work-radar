@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-27T15:23:11.072Z",
+  "observed_at": "2026-12-27T20:41:25.958Z",
   "run": {
-    "github_run_id": "52129355999",
+    "github_run_id": "52168343714",
     "github_run_attempt": "1",
-    "github_sha": "75e2c4cc7ef947036dc0006f1a07ae5a61667cf6",
+    "github_sha": "bad07e327c031f465b1eb0ecea74da7709816e0e",
     "baseline_ref": "HEAD"
   },
   "inventory": {
-    "previous_count": 550,
+    "previous_count": 549,
     "current_count": 549,
     "source_counts": {
       "lever": 16,
@@ -16,14 +16,12 @@
     }
   },
   "change_detection": {
-    "meaningful_change_count": 12,
+    "meaningful_change_count": 6,
     "added_count": 0,
-    "removed_count": 1,
-    "changed_count": 11,
+    "removed_count": 0,
+    "changed_count": 6,
     "added_ids": [],
-    "removed_ids": [
-      "workable-ecbae7f72e"
-    ],
+    "removed_ids": [],
     "changed": [
       {
         "id": "workable-5566905a4d",
@@ -32,14 +30,7 @@
         ]
       },
       {
-        "id": "workable-a8b0df11c0",
-        "fields": [
-          "lifecycle_state",
-          "lifecycle_stale_risk"
-        ]
-      },
-      {
-        "id": "workable-228cd639a2",
+        "id": "workable-bd6de01816",
         "fields": [
           "lifecycle_state",
           "lifecycle_stale_risk"
@@ -58,41 +49,13 @@
         ]
       },
       {
-        "id": "workable-2b169c90cf",
-        "fields": [
-          "lifecycle_state",
-          "hiring_intent_level"
-        ]
-      },
-      {
         "id": "workable-5f25c3afb1",
         "fields": [
           "hiring_momentum_state"
         ]
       },
       {
-        "id": "workable-d88d417bd7",
-        "fields": [
-          "freshness_bucket",
-          "lifecycle_state"
-        ]
-      },
-      {
-        "id": "workable-e768070620",
-        "fields": [
-          "freshness_bucket",
-          "lifecycle_state"
-        ]
-      },
-      {
-        "id": "workable-0d5da4b18d",
-        "fields": [
-          "freshness_bucket",
-          "lifecycle_state"
-        ]
-      },
-      {
-        "id": "workable-57db724459",
+        "id": "workable-3e1de14eab",
         "fields": [
           "freshness_bucket",
           "lifecycle_state"
@@ -104,17 +67,17 @@
     "lifecycle": {
       "state_counts": {
         "NEW_24H": 12,
-        "STALE_RISK_90D": 271,
+        "STALE_RISK_90D": 272,
         "ACTIVE": 99,
-        "LONG_RUNNING_60D": 67,
+        "LONG_RUNNING_60D": 66,
         "AGING_30D": 69,
-        "FRESH_7D": 14,
-        "NEW_3D": 17
+        "FRESH_7D": 15,
+        "NEW_3D": 16
       },
       "stale_risk_counts": {
         "LOW": 203,
-        "ELEVATED": 271,
-        "REVIEW": 75
+        "ELEVATED": 272,
+        "REVIEW": 74
       },
       "reopened_after_confirmed_close_count": 10,
       "changed_within_7d_count": 102,
