@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-26T23:42:12.592Z",
+  "observed_at": "2026-12-27T05:48:08.912Z",
   "run": {
-    "github_run_id": "52026323871",
+    "github_run_id": "52064707135",
     "github_run_attempt": "1",
-    "github_sha": "2c2c4dd35c41f4aafa435187057e41b2ec316d4e",
+    "github_sha": "d769d593018c8048df72c951571f780aff665e58",
     "baseline_ref": "HEAD"
   },
   "inventory": {
@@ -16,23 +16,53 @@
     }
   },
   "change_detection": {
-    "meaningful_change_count": 2,
+    "meaningful_change_count": 6,
     "added_count": 0,
     "removed_count": 0,
-    "changed_count": 2,
+    "changed_count": 6,
     "added_ids": [],
     "removed_ids": [],
     "changed": [
       {
-        "id": "workable-92408384aa",
+        "id": "workable-0777295b51",
         "fields": [
-          "location"
+          "lifecycle_state",
+          "lifecycle_stale_risk"
         ]
       },
       {
-        "id": "workable-19275ea428",
+        "id": "workable-5f0b0d6c40",
         "fields": [
-          "location"
+          "lifecycle_state",
+          "lifecycle_stale_risk"
+        ]
+      },
+      {
+        "id": "workable-b14eeea0f6",
+        "fields": [
+          "lifecycle_state",
+          "lifecycle_stale_risk"
+        ]
+      },
+      {
+        "id": "workable-22c24f7712",
+        "fields": [
+          "lifecycle_state",
+          "lifecycle_stale_risk"
+        ]
+      },
+      {
+        "id": "workable-0faef24db1",
+        "fields": [
+          "lifecycle_state"
+        ]
+      },
+      {
+        "id": "workable-3483bf4785",
+        "fields": [
+          "lifecycle_state",
+          "lifecycle_stale_risk",
+          "hiring_intent_level"
         ]
       }
     ]
@@ -41,17 +71,17 @@
     "lifecycle": {
       "state_counts": {
         "NEW_24H": 13,
-        "STALE_RISK_90D": 265,
+        "STALE_RISK_90D": 269,
         "ACTIVE": 100,
-        "LONG_RUNNING_60D": 71,
-        "AGING_30D": 71,
+        "LONG_RUNNING_60D": 69,
+        "AGING_30D": 69,
         "FRESH_7D": 11,
         "NEW_3D": 19
       },
       "stale_risk_counts": {
-        "LOW": 205,
-        "ELEVATED": 265,
-        "REVIEW": 80
+        "LOW": 204,
+        "ELEVATED": 269,
+        "REVIEW": 77
       },
       "reopened_after_confirmed_close_count": 10,
       "changed_within_7d_count": 102,
@@ -64,8 +94,8 @@
     },
     "hiring_intent": {
       "signal_level_counts": {
-        "MODERATE_EVIDENCE": 153,
-        "WEAK_EVIDENCE": 394,
+        "MODERATE_EVIDENCE": 152,
+        "WEAK_EVIDENCE": 395,
         "STRONG_EVIDENCE": 3
       },
       "score_is_probability": false,
