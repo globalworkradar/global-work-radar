@@ -1,32 +1,200 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-30T06:31:23.449Z",
+  "observed_at": "2026-12-30T16:08:04.651Z",
   "run": {
-    "github_run_id": "52695120091",
+    "github_run_id": "52787748203",
     "github_run_attempt": "1",
-    "github_sha": "81926d55a8c4cd19ebf537b18b75b7639b6f7a21",
+    "github_sha": "b6c4c920c4d75824135de943ce780a0717a93b54",
     "baseline_ref": "HEAD"
   },
   "inventory": {
     "previous_count": 544,
-    "current_count": 544,
+    "current_count": 546,
     "source_counts": {
       "lever": 16,
-      "workable_publishable": 637
+      "workable_publishable": 639
     }
   },
   "change_detection": {
-    "meaningful_change_count": 6,
-    "added_count": 0,
+    "meaningful_change_count": 37,
+    "added_count": 2,
     "removed_count": 0,
-    "changed_count": 6,
-    "added_ids": [],
+    "changed_count": 35,
+    "added_ids": [
+      "workable-798750818b",
+      "workable-607b9e828b"
+    ],
     "removed_ids": [],
     "changed": [
       {
-        "id": "workable-43661bcad4",
+        "id": "workable-1835a11bd7",
         "fields": [
-          "location"
+          "hiring_momentum_state"
+        ]
+      },
+      {
+        "id": "workable-e33749b0a4",
+        "fields": [
+          "hiring_momentum_state"
+        ]
+      },
+      {
+        "id": "workable-3ee3968348",
+        "fields": [
+          "hiring_momentum_state"
+        ]
+      },
+      {
+        "id": "workable-3863da2d2d",
+        "fields": [
+          "hiring_momentum_state"
+        ]
+      },
+      {
+        "id": "workable-b9964f098a",
+        "fields": [
+          "hiring_momentum_state"
+        ]
+      },
+      {
+        "id": "workable-2c84eab49c",
+        "fields": [
+          "hiring_momentum_state"
+        ]
+      },
+      {
+        "id": "workable-3fd706417c",
+        "fields": [
+          "hiring_momentum_state"
+        ]
+      },
+      {
+        "id": "workable-225b4123b8",
+        "fields": [
+          "hiring_momentum_state"
+        ]
+      },
+      {
+        "id": "workable-86941312bb",
+        "fields": [
+          "hiring_momentum_state"
+        ]
+      },
+      {
+        "id": "workable-6a42996879",
+        "fields": [
+          "hiring_momentum_state"
+        ]
+      },
+      {
+        "id": "workable-6ce68c228e",
+        "fields": [
+          "hiring_momentum_state"
+        ]
+      },
+      {
+        "id": "workable-650d64cd6f",
+        "fields": [
+          "hiring_momentum_state"
+        ]
+      },
+      {
+        "id": "workable-c550458f01",
+        "fields": [
+          "hiring_momentum_state"
+        ]
+      },
+      {
+        "id": "workable-f89512f650",
+        "fields": [
+          "hiring_momentum_state"
+        ]
+      },
+      {
+        "id": "workable-d354fd74a2",
+        "fields": [
+          "hiring_momentum_state"
+        ]
+      },
+      {
+        "id": "workable-5cad2fc7ee",
+        "fields": [
+          "hiring_momentum_state"
+        ]
+      },
+      {
+        "id": "workable-3844a2e68a",
+        "fields": [
+          "hiring_momentum_state"
+        ]
+      },
+      {
+        "id": "workable-7dd6104127",
+        "fields": [
+          "hiring_momentum_state"
+        ]
+      },
+      {
+        "id": "workable-238aef2e27",
+        "fields": [
+          "lifecycle_state",
+          "lifecycle_stale_risk"
+        ]
+      },
+      {
+        "id": "workable-7a2502bce8",
+        "fields": [
+          "hiring_momentum_state",
+          "hiring_intent_level"
+        ]
+      },
+      {
+        "id": "workable-21e5e580e6",
+        "fields": [
+          "hiring_momentum_state",
+          "hiring_intent_level"
+        ]
+      },
+      {
+        "id": "workable-2c27d4ed5c",
+        "fields": [
+          "hiring_momentum_state",
+          "hiring_intent_level"
+        ]
+      },
+      {
+        "id": "workable-3483bf4785",
+        "fields": [
+          "hiring_momentum_state",
+          "hiring_intent_level"
+        ]
+      },
+      {
+        "id": "workable-e40553c9cf",
+        "fields": [
+          "hiring_momentum_state",
+          "hiring_intent_level"
+        ]
+      },
+      {
+        "id": "workable-d86178cfa3",
+        "fields": [
+          "hiring_momentum_state",
+          "hiring_intent_level"
+        ]
+      },
+      {
+        "id": "workable-5c63cffe56",
+        "fields": [
+          "hiring_momentum_state",
+          "hiring_intent_level"
+        ]
+      },
+      {
+        "id": "workable-ce691cf2b2",
+        "fields": [
+          "hiring_momentum_state",
+          "hiring_intent_level"
         ]
       },
       {
@@ -36,30 +204,47 @@
         ]
       },
       {
-        "id": "workable-41e4b396a5",
+        "id": "workable-19275ea428",
+        "fields": [
+          "location"
+        ]
+      },
+      {
+        "id": "workable-9ea51a69fe",
+        "fields": [
+          "lifecycle_state"
+        ]
+      },
+      {
+        "id": "workable-5a5921c285",
         "fields": [
           "lifecycle_state",
           "hiring_intent_level"
         ]
       },
       {
-        "id": "workable-5d361c8b01",
+        "id": "workable-c59e727124",
         "fields": [
-          "lifecycle_state",
+          "lifecycle_state"
+        ]
+      },
+      {
+        "id": "workable-59360e1e50",
+        "fields": [
+          "hiring_momentum_state",
           "hiring_intent_level"
+        ]
+      },
+      {
+        "id": "workable-664242377e",
+        "fields": [
+          "freshness_bucket",
+          "lifecycle_state"
         ]
       },
       {
         "id": "workable-d590d9d956",
         "fields": [
-          "freshness_bucket"
-        ]
-      },
-      {
-        "id": "workable-ff461d7134",
-        "fields": [
-          "publishedAt",
-          "freshness_bucket",
           "lifecycle_state"
         ]
       }
@@ -68,18 +253,18 @@
   "intelligence": {
     "lifecycle": {
       "state_counts": {
-        "NEW_24H": 14,
-        "STALE_RISK_90D": 272,
-        "ACTIVE": 105,
-        "LONG_RUNNING_60D": 71,
-        "AGING_30D": 56,
-        "FRESH_7D": 20,
-        "NEW_3D": 6
+        "NEW_24H": 15,
+        "STALE_RISK_90D": 273,
+        "ACTIVE": 103,
+        "LONG_RUNNING_60D": 70,
+        "AGING_30D": 59,
+        "FRESH_7D": 19,
+        "NEW_3D": 7
       },
       "stale_risk_counts": {
-        "LOW": 195,
-        "ELEVATED": 272,
-        "REVIEW": 77
+        "LOW": 197,
+        "ELEVATED": 273,
+        "REVIEW": 76
       },
       "reopened_after_confirmed_close_count": 10,
       "changed_within_7d_count": 97,
@@ -92,9 +277,9 @@
     },
     "hiring_intent": {
       "signal_level_counts": {
-        "MODERATE_EVIDENCE": 151,
-        "WEAK_EVIDENCE": 391,
-        "STRONG_EVIDENCE": 2
+        "MODERATE_EVIDENCE": 157,
+        "WEAK_EVIDENCE": 384,
+        "STRONG_EVIDENCE": 5
       },
       "score_is_probability": false,
       "ghost_job_classifier": false,
