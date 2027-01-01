@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-31T16:26:51.152Z",
+  "observed_at": "2027-01-01T01:25:36.038Z",
   "run": {
-    "github_run_id": "52999202217",
+    "github_run_id": "53068802817",
     "github_run_attempt": "1",
-    "github_sha": "899e73822a117624d9d3d660b886d6eb1d3eb82f",
+    "github_sha": "dbeabefdf6bcf748377705d98bd0c778ea51b7b7",
     "baseline_ref": "HEAD"
   },
   "inventory": {
@@ -16,29 +16,17 @@
     }
   },
   "change_detection": {
-    "meaningful_change_count": 17,
-    "added_count": 1,
-    "removed_count": 1,
-    "changed_count": 15,
-    "added_ids": [
-      "workable-643da2b6df"
-    ],
-    "removed_ids": [
-      "workable-c94eb9b15a"
-    ],
+    "meaningful_change_count": 7,
+    "added_count": 0,
+    "removed_count": 0,
+    "changed_count": 7,
+    "added_ids": [],
+    "removed_ids": [],
     "changed": [
       {
-        "id": "workable-15867cfaf5",
+        "id": "workable-43661bcad4",
         "fields": [
-          "lifecycle_state",
-          "lifecycle_stale_risk"
-        ]
-      },
-      {
-        "id": "workable-8b8874eb9a",
-        "fields": [
-          "lifecycle_state",
-          "lifecycle_stale_risk"
+          "location"
         ]
       },
       {
@@ -54,79 +42,29 @@
         ]
       },
       {
-        "id": "workable-d7ad3878b4",
+        "id": "workable-c34ce30e92",
         "fields": [
           "lifecycle_state"
         ]
       },
       {
-        "id": "workable-4e3df00cdf",
+        "id": "workable-5ef8a1a755",
         "fields": [
-          "lifecycle_state",
-          "hiring_intent_level"
-        ]
-      },
-      {
-        "id": "workable-d88d417bd7",
-        "fields": [
-          "freshness_bucket",
           "lifecycle_state"
         ]
       },
       {
-        "id": "workable-e768070620",
+        "id": "workable-fcca8b906a",
+        "fields": [
+          "lifecycle_state"
+        ]
+      },
+      {
+        "id": "workable-3e1de14eab",
         "fields": [
           "freshness_bucket",
           "lifecycle_state",
           "hiring_intent_level"
-        ]
-      },
-      {
-        "id": "workable-0d5da4b18d",
-        "fields": [
-          "freshness_bucket",
-          "lifecycle_state"
-        ]
-      },
-      {
-        "id": "workable-52b99dbc9c",
-        "fields": [
-          "lifecycle_state"
-        ]
-      },
-      {
-        "id": "workable-20fd211295",
-        "fields": [
-          "freshness_bucket",
-          "lifecycle_state"
-        ]
-      },
-      {
-        "id": "workable-d783b3bde7",
-        "fields": [
-          "freshness_bucket",
-          "lifecycle_state"
-        ]
-      },
-      {
-        "id": "workable-9552c4b8ad",
-        "fields": [
-          "freshness_bucket",
-          "lifecycle_state"
-        ]
-      },
-      {
-        "id": "workable-798750818b",
-        "fields": [
-          "freshness_bucket",
-          "lifecycle_state"
-        ]
-      },
-      {
-        "id": "workable-607b9e828b",
-        "fields": [
-          "freshness_bucket",
-          "lifecycle_state"
         ]
       }
     ]
@@ -136,10 +74,10 @@
       "state_counts": {
         "NEW_24H": 12,
         "STALE_RISK_90D": 277,
-        "ACTIVE": 101,
+        "ACTIVE": 99,
         "LONG_RUNNING_60D": 66,
-        "AGING_30D": 64,
-        "FRESH_7D": 21,
+        "AGING_30D": 67,
+        "FRESH_7D": 20,
         "NEW_3D": 4
       },
       "stale_risk_counts": {
@@ -158,8 +96,8 @@
     },
     "hiring_intent": {
       "signal_level_counts": {
-        "MODERATE_EVIDENCE": 150,
-        "WEAK_EVIDENCE": 394,
+        "MODERATE_EVIDENCE": 149,
+        "WEAK_EVIDENCE": 395,
         "STRONG_EVIDENCE": 1
       },
       "score_is_probability": false,
