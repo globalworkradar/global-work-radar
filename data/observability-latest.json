@@ -1,27 +1,32 @@
 {
   "schema_version": 1,
-  "observed_at": "2027-01-01T22:16:37.732Z",
+  "observed_at": "2027-01-02T06:19:39.907Z",
   "run": {
-    "github_run_id": "53207893029",
+    "github_run_id": "53259194313",
     "github_run_attempt": "1",
-    "github_sha": "ca5462c8719b13417c133a2caf03e7099d2ee21e",
+    "github_sha": "f08719b270c7a8c746eb657b38c9635a5f4f952d",
     "baseline_ref": "HEAD"
   },
   "inventory": {
     "previous_count": 545,
-    "current_count": 545,
+    "current_count": 541,
     "source_counts": {
       "lever": 14,
-      "workable_publishable": 639
+      "workable_publishable": 631
     }
   },
   "change_detection": {
-    "meaningful_change_count": 3,
+    "meaningful_change_count": 8,
     "added_count": 0,
-    "removed_count": 0,
-    "changed_count": 3,
+    "removed_count": 4,
+    "changed_count": 4,
     "added_ids": [],
-    "removed_ids": [],
+    "removed_ids": [
+      "workable-87e0e9610e",
+      "workable-83b0d19556",
+      "workable-d5f0a06681",
+      "workable-92408384aa"
+    ],
     "changed": [
       {
         "id": "workable-43661bcad4",
@@ -30,14 +35,22 @@
         ]
       },
       {
-        "id": "workable-92408384aa",
+        "id": "workable-53d25cdbcf",
         "fields": [
           "location"
         ]
       },
       {
-        "id": "workable-e23e51c2f9",
+        "id": "workable-db6e683d8f",
         "fields": [
+          "lifecycle_state",
+          "lifecycle_stale_risk"
+        ]
+      },
+      {
+        "id": "workable-ff461d7134",
+        "fields": [
+          "freshness_bucket",
           "lifecycle_state"
         ]
       }
@@ -49,18 +62,18 @@
         "NEW_24H": 11,
         "STALE_RISK_90D": 277,
         "ACTIVE": 109,
-        "LONG_RUNNING_60D": 69,
-        "AGING_30D": 69,
-        "FRESH_7D": 6,
-        "NEW_3D": 4
+        "LONG_RUNNING_60D": 67,
+        "AGING_30D": 67,
+        "FRESH_7D": 7,
+        "NEW_3D": 3
       },
       "stale_risk_counts": {
-        "LOW": 193,
+        "LOW": 191,
         "ELEVATED": 277,
-        "REVIEW": 75
+        "REVIEW": 73
       },
       "reopened_after_confirmed_close_count": 10,
-      "changed_within_7d_count": 95,
+      "changed_within_7d_count": 94,
       "thresholds_days": {
         "aging": 30,
         "long_running": 60,
@@ -70,8 +83,8 @@
     },
     "hiring_intent": {
       "signal_level_counts": {
-        "MODERATE_EVIDENCE": 145,
-        "WEAK_EVIDENCE": 399,
+        "MODERATE_EVIDENCE": 144,
+        "WEAK_EVIDENCE": 396,
         "STRONG_EVIDENCE": 1
       },
       "score_is_probability": false,
